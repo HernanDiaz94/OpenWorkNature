@@ -105,7 +105,7 @@ if (isset($_GET['c'], $_GET['m'])) {
 					  </button>
 					</div>
 					<?php endif; ?>
-					<form class="form-contact contact_form" action="contact_process.php" method="post" novalidate>
+					<form class="form-contact contact_form" id="contactForm" action="contact_process.php" method="post" novalidate>
 						<input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars($_SESSION['contact_csrf_token'], ENT_QUOTES, 'UTF-8'); ?>">
 						<div class="row">
 							<div class="col-12">
@@ -133,7 +133,7 @@ if (isset($_GET['c'], $_GET['m'])) {
 								</div>
 							</div>
 						</div>
-						<button type="submit" class="button button-contactForm boxed-btn mb-30 mb-lg-0">Enviar</button>
+						<button type="submit" id="contactSubmitBtn" class="button button-contactForm boxed-btn mb-30 mb-lg-0">Enviar</button>
 					</form>
                     
                     </div>
@@ -221,13 +221,13 @@ if (isset($_GET['c'], $_GET['m'])) {
         <script src="./assets/js/main.js"></script>
         <script>
 $(document).ready(function(){
- 
+
 	$('.ir-arriba').click(function(){
 		$('body, html').animate({
-		
+
 		}, 300);
 	});
- 
+
 	$(window).scroll(function(){
 		if( $(this).scrollTop() > 0 ){
 			$('.ir-arriba').slideDown(300);
@@ -235,7 +235,31 @@ $(document).ready(function(){
 			$('.ir-arriba').slideUp(300);
 		}
 	});
- 
+
+	var form = document.getElementById('contactForm');
+	var submitBtn = document.getElementById('contactSubmitBtn');
+	if (form && submitBtn) {
+		var tracked = false;
+		form.addEventListener('submit', function () {
+			if (tracked) return;
+			tracked = true;
+			try {
+				var payload = new Blob(['event=submit_click'], { type: 'application/x-www-form-urlencoded' });
+				if (navigator.sendBeacon) {
+					navigator.sendBeacon('contact_track.php', payload);
+				} else {
+					fetch('contact_track.php', {
+						method: 'POST',
+						body: 'event=submit_click',
+						headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+						keepalive: true,
+						credentials: 'same-origin'
+					}).catch(function () {});
+				}
+			} catch (e) {}
+		});
+	}
+
 });
 </script>
     </body>
