@@ -63,13 +63,10 @@
                                     <!-- <img src="assets/img/hero/Logo2.png" alt="logoAltOWN"> -->
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6 col-sm-12" style="padding-top:200px">
+                            <div class="col-lg-4 col-md-6 col-sm-12 hero-caption-col">
                                 <div class="hero__caption">
                                     <p>
-                                        <h2 class="text-uppercase" 
-                                            style="color: #000; text-align:justify-content-right; font-weight: 700; "
-                                            data-animation="fadeInLeft" 
-                                            data-delay=".6s">
+                                        <h2 class="text-uppercase hero-home-title" data-animation="fadeInLeft" data-delay=".6s">
                                             Nos adaptamos a las necesidades de nuestros clientes en cualquiera de las etapas del proceso productivo.
                                         </h2>
                                     </p>

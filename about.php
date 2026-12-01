@@ -65,7 +65,7 @@
                                     <!--                                 <h1 data-animation="fadeInLeft" data-delay=".4s">NOS ADAPTAMOS A LAS NECESIDADES DE NUESTROS CLIENTES EN CUALQUIERA DE LAS ETAPAS DE UN PROCESO PRODUCTIVO
 -->
                                     <p>
-                                    <h2 class="text-uppercase" style="color:rgba(234, 124, 47, 1);text-align:justify-content-center" data-animation="fadeInLeft" data-delay=".6s">Nos adaptamos a las necesidades
+                                    <h2 class="text-uppercase hero-about-title" data-animation="fadeInLeft" data-delay=".6s">Nos adaptamos a las necesidades
                                         de nuestros clientes en cualquiera de las etapas de un proceso productivo.</h2>
                                     </p>
                                     <!-- Hero-btn -->
