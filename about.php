@@ -126,26 +126,26 @@
             <div class="dg-wrapper">
 
                 <!-- Imagenes 2021 Agosto-->
-                <a href="#"><img src="images/fotos23/23F01.JPG" title="image01" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F02.JPG" title="image02" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F03.JPG" title="image03" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F04.JPG" title="image04" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F05.JPG" title="image05" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F06.JPG" title="image06" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F07.JPG" title="image07" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F08.JPG" title="image08" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F09.JPG" title="image09" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F10.JPG" title="image10" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F11.JPG" title="image11" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F12.JPG" title="image12" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F13.JPG" title="image13" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F14.JPG" title="image14" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F15.JPG" title="image15" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F16.JPG" title="image16" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F17.JPG" title="image17" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F18.JPG" title="image18" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F19.JPG" title="image19" width="500px" height="350px"></a>
-                <a href="#"><img src="images/fotos23/23F20.JPG" title="image20" width="500px" height="350px"></a>
+                <a href="#"><img src="images/fotos23/23F01.JPG" title="image01"></a>
+                <a href="#"><img src="images/fotos23/23F02.JPG" title="image02"></a>
+                <a href="#"><img src="images/fotos23/23F03.JPG" title="image03"></a>
+                <a href="#"><img src="images/fotos23/23F04.JPG" title="image04"></a>
+                <a href="#"><img src="images/fotos23/23F05.JPG" title="image05"></a>
+                <a href="#"><img src="images/fotos23/23F06.JPG" title="image06"></a>
+                <a href="#"><img src="images/fotos23/23F07.JPG" title="image07"></a>
+                <a href="#"><img src="images/fotos23/23F08.JPG" title="image08"></a>
+                <a href="#"><img src="images/fotos23/23F09.JPG" title="image09"></a>
+                <a href="#"><img src="images/fotos23/23F10.JPG" title="image10"></a>
+                <a href="#"><img src="images/fotos23/23F11.JPG" title="image11"></a>
+                <a href="#"><img src="images/fotos23/23F12.JPG" title="image12"></a>
+                <a href="#"><img src="images/fotos23/23F13.JPG" title="image13"></a>
+                <a href="#"><img src="images/fotos23/23F14.JPG" title="image14"></a>
+                <a href="#"><img src="images/fotos23/23F15.JPG" title="image15"></a>
+                <a href="#"><img src="images/fotos23/23F16.JPG" title="image16"></a>
+                <a href="#"><img src="images/fotos23/23F17.JPG" title="image17"></a>
+                <a href="#"><img src="images/fotos23/23F18.JPG" title="image18"></a>
+                <a href="#"><img src="images/fotos23/23F19.JPG" title="image19"></a>
+                <a href="#"><img src="images/fotos23/23F20.JPG" title="image20"></a>
             </div>
             <nav>
                 <span class="dg-prev">&lt;</span>

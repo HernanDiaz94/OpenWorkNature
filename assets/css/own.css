@@ -165,6 +165,11 @@ iframe {
     max-width: 100%;
 }
 
+.dg-wrapper a img {
+    width: 100%;
+    height: auto;
+}
+
 .hero-caption-col {
     padding-top: 200px;
 }
