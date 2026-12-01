@@ -109,9 +109,34 @@
 
 
 .haveAproject2 {
-background-color:#ebebed;/*-image: linear-gradient(to right, #ed7d31 0%, #ffa739, #ffe3a4, #8fabdd, #2f5596, #203864 100% );*/
-    padding-top: 44px;
-    padding-bottom: 24px;
+    background-color: #ebebed; /*-image: linear-gradient(to right, #ed7d31 0%, #ffa739, #ffe3a4, #8fabdd, #2f5596, #203864 100% );*/
+    padding: 56px 0;
+}
+
+.haveAproject2 .section-tittle h2 {
+    margin-bottom: 0;
+}
+
+@media (max-width: 991px) {
+    .haveAproject2 {
+        padding: 48px 0;
+    }
+
+    .haveAproject2 .section-tittle h2 {
+        font-size: 42px;
+        line-height: 1.2;
+    }
+}
+
+@media (max-width: 767px) {
+    .haveAproject2 {
+        padding: 40px 0;
+    }
+
+    .haveAproject2 .section-tittle h2 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
 }
 /*********************************************************************/
 /* Bootstrap 4 Multiple Item Carousel */
