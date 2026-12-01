@@ -2,11 +2,7 @@
 	padding: 64px 69px 54px 78px;
 	background-repeat: no-repeat;
 	border-radius: 10px;
-
-    position: absolute;
-    bottom: 0;
-    right: 0px;
-    text-align: right;
+    position: relative;
     @media #{$md}{
         padding: 42px 69px 36px 57px;
     }
@@ -30,7 +26,7 @@
     }
     .wantToWork-caption{
         h2{
-            color: #000;
+            color: #fff;
             font-size: 40px;
             font-weight: 700;
             line-height: 1.4;
@@ -45,7 +41,7 @@
             }
         }
         p{
-            color: #000;
+            color: #fff;
             @media #{$lg}{
                 padding-right: 20px;
             }

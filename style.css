@@ -223,7 +223,6 @@
 }
 
 
-/*Algo que use para los iconos de iconofy(linkedin and google my business)*/
 .iconify{
 	background: url('https://api.iconify.design/mdi/google-my-business.svg?color=%234780ea') no-repeat center center / contain;
 	content: url('https://api.iconify.design/mdi/google-my-business.svg?color=%234780ea');
