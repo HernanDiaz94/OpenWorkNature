@@ -7,6 +7,8 @@ function redirect_with_message($message, $type = 'danger') {
     exit;
 }
 
+require_once __DIR__ . '/includes/request_guard.php';
+
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     redirect_with_message('Solicitud inválida.', 'danger');
 }
@@ -15,6 +17,16 @@ $postedToken = isset($_POST['csrf_token']) ? (string) $_POST['csrf_token'] : '';
 $sessionToken = isset($_SESSION['contact_csrf_token']) ? (string) $_SESSION['contact_csrf_token'] : '';
 if ($postedToken === '' || $sessionToken === '' || !hash_equals($sessionToken, $postedToken)) {
     redirect_with_message('No se pudo validar el formulario. Por favor, recargá la página e intentá nuevamente.', 'danger');
+}
+
+$honeypot = trim((string) ($_POST['own_hp'] ?? ''));
+if ($honeypot !== '') {
+    unset($_SESSION['contact_csrf_token']);
+    redirect_with_message('Muchas gracias por contactarse con OWN. A la brevedad nos pondremos en contacto con usted. Saludos.', 'success');
+}
+
+if (own_rate_limited('contact', 5, 3600)) {
+    redirect_with_message('Recibimos varios envíos en poco tiempo. Por favor, espere unos minutos e intente nuevamente.', 'warning');
 }
 
 $name = trim((string) ($_POST['name'] ?? ''));

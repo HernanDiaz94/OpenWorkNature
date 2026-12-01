@@ -107,6 +107,10 @@ if (isset($_GET['c'], $_GET['m'])) {
 					<?php endif; ?>
 					<form class="form-contact contact_form" id="contactForm" action="contact_process.php" method="post" novalidate>
 						<input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars($_SESSION['contact_csrf_token'], ENT_QUOTES, 'UTF-8'); ?>">
+						<div style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+							<label for="own_hp">No completar</label>
+							<input type="text" name="own_hp" id="own_hp" value="" tabindex="-1" autocomplete="off">
+						</div>
 						<div class="row">
 							<div class="col-12">
 								<div class="form-group">
