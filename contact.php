@@ -133,7 +133,7 @@ if (isset($_GET['c'], $_GET['m'])) {
 								</div>
 							</div>
 						</div>
-						<button type="submit" class="button button-contactForm boxed-btn">Enviar</button>
+						<button type="submit" class="button button-contactForm boxed-btn mb-30 mb-lg-0">Enviar</button>
 					</form>
                     
                     </div>
