@@ -178,9 +178,39 @@ iframe {
     color: rgba(234, 124, 47, 1);
 }
 
+.proyect-banner {
+    padding: 40px 50px;
+}
+
+.proyect-caption h2 {
+    color: #000;
+    -webkit-text-stroke: 0.5px #fff;
+    margin: 0 0 10px;
+}
+
+.proyect-caption p {
+    color: #000;
+    margin: 0;
+    font-weight: 600;
+}
+
 @media (max-width: 991px) {
     .hero-caption-col {
         padding-top: 40px;
+    }
+
+    .proyect-banner {
+        padding: 32px 24px;
+    }
+
+    .proyect-caption {
+        text-align: center;
+    }
+}
+
+@media (max-width: 767px) {
+    .proyect-btn-wrap {
+        text-align: center;
     }
 }
 
