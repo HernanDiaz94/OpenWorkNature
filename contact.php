@@ -1,11 +1,36 @@
+<?php
+session_start();
+if (empty($_SESSION['contact_csrf_token'])) {
+    $_SESSION['contact_csrf_token'] = bin2hex(random_bytes(32));
+}
+
+$contactAlertClass = '';
+$contactAlertMessage = '';
+$allowedAlertClasses = ['success', 'danger', 'warning', 'info'];
+
+if (isset($_GET['c'], $_GET['m'])) {
+    $rawClass = base64_decode((string) $_GET['c'], true);
+    $rawMessage = base64_decode((string) $_GET['m'], true);
+
+    if ($rawClass !== false && $rawMessage !== false) {
+        $rawClass = strtolower(trim($rawClass));
+        $rawMessage = trim($rawMessage);
+
+        if (in_array($rawClass, $allowedAlertClasses, true) && $rawMessage !== '') {
+            $contactAlertClass = $rawClass;
+            $contactAlertMessage = $rawMessage;
+        }
+    }
+}
+?>
 <!doctype html>
-<html class="no-js" lang="zxx">
+<html class="no-js" lang="es">
 
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>OWN </title>
-    <meta name="description" content="">
+    <title>Contacto | OWN Consultoría</title>
+    <meta name="description" content="Contactá a OWN Consultoría para solicitar presupuesto o realizar consultas sobre servicios ambientales, análisis químicos y certificaciones.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- <link rel="manifest" href="site.webmanifest"> -->
@@ -72,42 +97,43 @@
                         <h2 class="contact-title">Ponerse en contacto</h2>
                     </div>
                     <div class="col-lg-6">
-					<div class="alert alert-<?php echo base64_decode($_GET['c']) ?> alert-dismissible fade show" role="alert">
-					  <?php echo base64_decode($_GET['m']) ?>
+					<?php if ($contactAlertMessage !== ''): ?>
+					<div class="alert alert-<?php echo htmlspecialchars($contactAlertClass, ENT_QUOTES, 'UTF-8'); ?> alert-dismissible fade show" role="alert">
+					  <?php echo htmlspecialchars($contactAlertMessage, ENT_QUOTES, 'UTF-8'); ?>
 					  <button type="button" class="close" data-dismiss="alert" aria-label="Close">
 						<span aria-hidden="true">&times;</span>
 					  </button>
 					</div>
-					<form class="form-contact contact_form"  action="contact_process.php" method="post">
-						 <div class="row">
-							 <div class="col-12">
-										<div class="form-group">
-											<textarea class="form-control w-100" 
-											name="message" id="message" cols="30" rows="9" 
-											onfocus="this.placeholder = ''" 
-											onblur="this.placeholder = 'Escriba su mensaje'" 
-											placeholder=" Escriba su mensaje"></textarea>
-										</div>
-							    <div class="col-sm-6">
-                                    <div class="form-group">
-                                        <input class="form-control valid" name="name" id="name" type="text" onfocus="this.placeholder = ''" onblur="this.placeholder = 'Ingrese su Nombre'" placeholder="Ingrese su Nombre">
-                                    </div>
-                                </div>
-								<div class="col-sm-6">
-                                    <div class="form-group">
-                                        <input class="form-control valid" name="email" id="email" type="email" onfocus="this.placeholder = ''" onblur="this.placeholder = 'Ingrese su Email'" placeholder="Email">
-                                    </div>
-                                </div>
-                                <div class="col-12">
-                                    <div class="form-group">
-                                        <input class="form-control" name="subject" id="subject" type="text" onfocus="this.placeholder = ''" onblur="this.placeholder = 'Ingresar Asunto'" placeholder="Ingresar Asunto">
-                                    </div>
-                                </div>
-							  </div>
-							  
-						  </div>
-						
-						<input type="submit" class="button button-contactForm boxed-btn">
+					<?php endif; ?>
+					<form class="form-contact contact_form" action="contact_process.php" method="post" novalidate>
+						<input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars($_SESSION['contact_csrf_token'], ENT_QUOTES, 'UTF-8'); ?>">
+						<div class="row">
+							<div class="col-12">
+								<div class="form-group">
+									<label for="message">Mensaje</label>
+									<textarea class="form-control w-100" name="message" id="message" cols="30" rows="9" required maxlength="5000" placeholder="Escriba su mensaje"></textarea>
+								</div>
+							</div>
+							<div class="col-sm-6">
+								<div class="form-group">
+									<label for="name">Nombre</label>
+									<input class="form-control valid" name="name" id="name" type="text" required maxlength="100" placeholder="Ingrese su nombre">
+								</div>
+							</div>
+							<div class="col-sm-6">
+								<div class="form-group">
+									<label for="email">Email</label>
+									<input class="form-control valid" name="email" id="email" type="email" required maxlength="254" placeholder="Ingrese su email">
+								</div>
+							</div>
+							<div class="col-12">
+								<div class="form-group">
+									<label for="subject">Asunto</label>
+									<input class="form-control" name="subject" id="subject" type="text" required maxlength="150" placeholder="Ingrese el asunto">
+								</div>
+							</div>
+						</div>
+						<button type="submit" class="button button-contactForm boxed-btn">Enviar</button>
 					</form>
                     
                     </div>
@@ -140,7 +166,7 @@
                             <span class="contact-info__icon"><i class="ti-email"></i></span>
                             <div class="media-body">
                                 <h3>Linkedin OWN</h3>
-                                <p> <a class="text-primary" href="https://www.linkedin.com/company/open-work-nature/" target="blank">Seguinos</a></p>
+                                <p> <a class="text-primary" href="https://www.linkedin.com/company/open-work-nature/" target="_blank" rel="noopener noreferrer">Seguinos</a></p>
                             </div>
                         </div>
                       					

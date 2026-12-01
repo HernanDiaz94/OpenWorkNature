@@ -1,4 +1,4 @@
-	<a href="folleto.pdf" target="_blank"><span class="ir-arriba icon-arrow-up2">
+	<a href="folleto.pdf" target="_blank" rel="noopener noreferrer"><span class="ir-arriba icon-arrow-up2">
 	<i class="ti-arrow-down"></i> Descargar Folleto</span></a>
 
  <!-- Header Start -->
@@ -26,7 +26,7 @@
 											<ul class="submenu">
                                                 <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="uno" href="services.php#analisis">Análisis de Metales</a></li>
                                                 <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="dos" href="services.php#procesos">Procesos Químicos</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="tres" href="services.php#insumos">Capacitación y Entrenamiento</a></li>
+                                                <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="tres" href="services.php#capacitacion">Capacitación y Entrenamiento</a></li>
                                                 <li style="margin-left: 0px;backgound-color:#183a66"><a  class="cinco" href="services.php#consultoria">Consultoría y Soporte</a></li>
                                                 <li style="margin-left: 0px;backgound-color:#8eaad4"><a  class="seis" href="services.php#certificaciones">Certificaciones ISO</a></li>
                                                 <li style="margin-left: 0px;backgound-color:#8eaad4"><a  class="siete" href="services.php#soluciones">Soluciones Ambientales</a></li>
@@ -36,12 +36,12 @@
                                         <!--<li><a href="#">Clientes</a></li>-->
                                         <li><a href="contact.php">Solicitar Presupuesto</a></li>
                                         <li>
-                                            <a href="https://www.linkedin.com/company/open-work-nature/" target="_blank" title="Linkedin">
+                                            <a href="https://www.linkedin.com/company/open-work-nature/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
                                                  <!-- <span ><i class="ti-linkedin"></i></span> icono viejo -->
                                                  <span class="iconify" data-icon="logos:linkedin-icon" data-width="32" data-height="32"></span>
                                             </a></li>
                                         <li>
-                                            <a href="https://g.page/ownconsultoriacatamarca/" target="_blank" title="Google My Business">
+                                            <a href="https://g.page/ownconsultoriacatamarca/" target="_blank" rel="noopener noreferrer" title="Google My Business">
                                                 <span class="iconify" data-icon="simple-icons:googlemybusiness"  style="color: #0a66c2;" data-width="32" data-height="32"></span>
                                             </a>
                                         </li>

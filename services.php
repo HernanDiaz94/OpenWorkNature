@@ -1,10 +1,10 @@
 <!doctype html>
-<html class="no-js" lang="zxx">
+<html class="no-js" lang="es">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <title>OWN </title>
-        <meta name="description" content="">
+        <title>Servicios | OWN Consultoría</title>
+        <meta name="description" content="Servicios de OWN Consultoría: análisis de metales, procesos químicos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <link rel="manifest" href="site.webmanifest">
@@ -133,7 +133,7 @@
                         <div class="single-generating d-flex mb-30">
                              <div class="col-md-2 d-none d-lg-block rombo5 mt-3">
                             </div>
-                            <div class="generating-cap" id="certificaciones" name="certificaciones">
+                            <div class="generating-cap" id="consultoria" name="consultoria">
                                 <h4>Consultoría y Soporte</h4>
                                 <p >
                                 Asesoramiento en protocolos de toma y preparación de muestras.
@@ -154,7 +154,7 @@
                         <div class="single-generating d-flex mb-30">
                              <div class="col-md-2 d-none d-lg-block rombo6 mt-3">
                             </div>
-                            <div class="generating-cap" id="soluciones" name="soluciones">
+                            <div class="generating-cap" id="certificaciones" name="certificaciones">
                                 <h4>Certificaciones ISO</h4>
                                 <p >
                                     Diseño e implementación de Sistemas de Gestión bajo normas

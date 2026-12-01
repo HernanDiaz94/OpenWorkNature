@@ -1,11 +1,11 @@
 <!doctype html>
-<html class="no-js" lang="zxx">
+<html class="no-js" lang="es">
 
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>OWN </title>
-    <meta name="description" content="">
+    <title>OWN Consultoría | Servicios ambientales y químicos</title>
+    <meta name="description" content="OWN Consultoría brinda servicios de análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="manifest" href="site.webmanifest">
