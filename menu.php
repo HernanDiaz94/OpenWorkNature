@@ -7,11 +7,10 @@
                 <div class="container">
                     <div class="row align-items-center">
                         <!-- Logo -->
-                        <div class="col-xl-2 col-lg-2 col-md-1">
+                        <div class="col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6">
                             <div class="logo">
 								<a href="index.php">
-									<img src="assets/img/logo/Logo.png" alt="" class="img-responsive d-none d-md-block" width="99%">
-									<img src="assets/img/logo/Logo.png" alt="" width="60%" class="img-responsive  d-md-none d-sm-block">
+									<img src="assets/img/logo/Logo.png" alt="OWN Consultoría" class="img-responsive">
 								</a>
                             </div>
                         </div>
@@ -56,8 +55,8 @@
                             </div>
                         </div>
                         <!-- Mobile Menu -->
-                        <div class="col-12">
-                            <div class="mobile_menu d-block d-lg-none"></div>
+                        <div class="col-12 d-lg-none">
+                            <div class="mobile_menu"></div>
                         </div>
                     </div>
                 </div>
