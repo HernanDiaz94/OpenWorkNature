@@ -210,6 +210,11 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
   color: var(--own-accent);
   margin-bottom: 12px;
 }
+.slider-area .hero__caption .hero-kicker {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 0;
+}
 @media (max-width: 767px) { .haveAproject2 { padding: 52px 0 !important; } .section-tittle { margin-bottom: 36px; } }
 
 /* Home hero */
