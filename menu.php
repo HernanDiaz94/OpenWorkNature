@@ -11,7 +11,7 @@
                         <div class="col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6">
                             <div class="logo">
 								<a href="index.php">
-									<img src="assets/img/logo/Logo.png" alt="OWN Consultoría" class="img-responsive">
+									<img src="assets/img/logo/Logo.png" alt="OWN Consultoría" class="img-responsive" width="534" height="291" decoding="async">
 								</a>
                             </div>
                         </div>

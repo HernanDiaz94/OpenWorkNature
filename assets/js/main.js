@@ -26,6 +26,7 @@
 /* 3. MainSlider-1 */
     function mainSlider() {
       var BasicSlider = $('.slider-active');
+      if (!BasicSlider.length || !$.fn.slick) return;
       BasicSlider.on('init', function (e, slick) {
         var $firstAnimatingElements = $('.single-slider:first-child').find('[data-animation]');
         doAnimations($firstAnimatingElements);
