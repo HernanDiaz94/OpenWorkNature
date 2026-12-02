@@ -36,13 +36,13 @@
                                         <!--<li><a href="#">Clientes</a></li>-->
                                         <li><a href="contact.php">Solicitar Presupuesto</a></li>
                                         <li>
-                                            <a href="https://www.linkedin.com/company/open-work-nature/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                                            <a href="https://www.linkedin.com/company/open-work-nature/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
                                                  <!-- <span ><i class="ti-linkedin"></i></span> icono viejo -->
-                                                 <span class="iconify" data-icon="logos:linkedin-icon" data-width="32" data-height="32"></span>
+                                                 <span class="iconify" data-icon="logos:linkedin-icon" data-width="32" data-height="32" aria-hidden="true"></span>
                                             </a></li>
                                         <li>
-                                            <a href="https://g.page/ownconsultoriacatamarca/" target="_blank" rel="noopener noreferrer" title="Google My Business">
-                                                <span class="iconify" data-icon="simple-icons:googlemybusiness"  style="color: #0a66c2;" data-width="32" data-height="32"></span>
+                                            <a href="https://g.page/ownconsultoriacatamarca/" target="_blank" rel="noopener noreferrer" title="Google My Business" aria-label="Google My Business">
+                                                <span class="iconify" data-icon="simple-icons:googlemybusiness"  style="color: #0a66c2;" data-width="32" data-height="32" aria-hidden="true"></span>
                                             </a>
                                         </li>
                                         <!-- link google my businnes https://g.page/ownconsultoriacatamarca/ -->

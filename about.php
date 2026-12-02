@@ -29,8 +29,10 @@
 
 <body>
 
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
     <!-- Preloader Start -->
-    <div id="preloader-active">
+    <div id="preloader-active" aria-hidden="true">
         <div class="preloader d-flex align-items-center justify-content-center">
             <div class="preloader-inner position-relative">
                 <div class="preloader-circle"></div>
@@ -44,7 +46,7 @@
     <header>
         <?php include "menu.php" ?>
     </header>
-    <main>
+    <main id="contenido">
         <!-- Slider Area Start-->
         <div class="slider-area ">
             <div class="slider-active">
@@ -110,9 +112,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="about-gallery-carousel" aria-label="Galería de fotos de OWN Consultoría">
-                    <button type="button" class="about-gallery-nav about-gallery-prev" aria-label="Foto anterior"><i class="ti-angle-left"></i></button>
-                    <div class="about-gallery-viewport" tabindex="0" aria-roledescription="carrusel">
+                <div class="about-gallery-carousel" role="region" aria-label="Galería de fotos de OWN Consultoría">
+                    <button type="button" class="about-gallery-nav about-gallery-prev" aria-label="Foto anterior"><i class="ti-angle-left" aria-hidden="true"></i></button>
+                    <div class="about-gallery-viewport" role="group" tabindex="0" aria-roledescription="carrusel">
                         <div class="about-gallery-track">
                             <figure class="about-gallery-slide"><img src="images/fotos23/23F01.webp" alt="Actividad de OWN Consultoría en campo 1" loading="lazy" decoding="async" width="1280" height="960"></figure>
                             <figure class="about-gallery-slide"><img src="images/fotos23/23F02.webp" alt="Actividad de OWN Consultoría en campo 2" loading="lazy" decoding="async" width="1280" height="960"></figure>
@@ -136,7 +138,7 @@
                             <figure class="about-gallery-slide"><img src="images/fotos23/23F20.webp" alt="Actividad de OWN Consultoría en campo 20" loading="lazy" decoding="async" width="1280" height="960"></figure>
                         </div>
                     </div>
-                    <button type="button" class="about-gallery-nav about-gallery-next" aria-label="Foto siguiente"><i class="ti-angle-right"></i></button>
+                    <button type="button" class="about-gallery-nav about-gallery-next" aria-label="Foto siguiente"><i class="ti-angle-right" aria-hidden="true"></i></button>
                 </div>
                 <div class="about-gallery-dots" aria-label="Paginación de galería"></div>
             </div>
@@ -149,7 +151,7 @@
                     <div class="row">
                         <div class="col-md-6">
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-user"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-user"></i></span>
                                 <div class="media-body">
                                     <h3>Gonzalo Morales</h3>
                                     <p>Lic. en Biotecnología</p>
@@ -158,7 +160,7 @@
                         </div>
                         <div class="col-md-6 mt-sm-20 ">
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-user"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-user"></i></span>
                                 <div class="media-body">
                                     <h3>Virginia Córdoba</h3>
                                     <p>Mgter. en Conservación y Gestión Ambiental - Bióloga</p>
@@ -172,28 +174,28 @@
                     <div class="row">
                         <div class="col-md-3">
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="1-item">
                                     <h3>Lic. en Ciencias Biológicas</h3><br>
                                 </div>
 
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="2-item">
                                     <h3>Lic. en Biotecnología</h3><br>
                                 </div>
 
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="3-item">
                                     <h3>Lic. en Geología</h3><br>
                                 </div>
 
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="4-item">
                                     <h3>Lic. en Geografía</h3><br>
                                 </div>
@@ -202,25 +204,25 @@
 
                         <div class="col-md-3">
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="5-item">
                                     <h3>Lic. en Química</h3><br>
                                 </div>
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="6-item">
                                     <h3>Lic. en Gestión Ambiental</h3><br>
                                 </div>
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="7-item">
                                     <h3>Lic. en Recursos Naturales</h3><br>
                                 </div>
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="8-item">
                                     <h3>Lic. en Comunicación Social</h3><br>
                                 </div>
@@ -229,19 +231,19 @@
 
                         <div class="col-md-3">
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="9-item">
                                     <h3>Lic. en Higiene y Seguridad</h3><br>
                                 </div>
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body">
                                     <h3>Ing. Agrimensor</h3><br>
                                 </div>
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="10-item">
                                     <h3>Ing. Civil</h3><br>
                                 </div>
@@ -250,19 +252,19 @@
 
                         <div class="col-md-3">
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="11-item">
                                     <h3>Topógrafo</h3><br>
                                 </div>
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="12-item">
                                     <h3>Logística Integral</h3><br>
                                 </div>
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
                                 <div class="media-body" id="13-item">
                                     <h3>Arquitecto</h3><br>
                                 </div>
@@ -283,28 +285,28 @@
                     <div class="row">
                         <div class="col-md-12">
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-file"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-file"></i></span>
                                 <div class="media-body mt-1">
                                     <h3>Registro INPI- Intituto Nacional de la Propiedad Industrial</h3>
                                 </div>
                                 
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-file"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-file"></i></span>
                                 <div class="media-body mt-1">
                                     <h3>Registro de Proveedores de Empresas Mineras</h3>
                                 </div>
                                 
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-file"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-file"></i></span>
                                 <div class="media-body mt-1">
                                     <h3>Certificado de inscripcion en la Direccion Provincial de Gestion Ambiental (DPGA) </h3>
                                 </div>
                                 
                             </div>
                             <div class="media contact-info">
-                                <span class="contact-info__icon"><i class="ti-file"></i></span>
+                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-file"></i></span>
                                 <div class="media-body mt-1">
                                     <h3>Constancia de inscripcion DPGA</h3>
                                 </div>
@@ -349,6 +351,8 @@
             var $dots = $('.about-gallery-dots');
             var index = 0;
             var timer;
+            var motionQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+            var reduceMotion = motionQuery ? motionQuery.matches : false;
 
             function visibleCount() {
                 if (window.innerWidth < 768) return 1;
@@ -365,7 +369,7 @@
                 for (var i = 0; i <= maxIndex(); i++) {
                     $('<button type="button" class="about-gallery-dot" aria-label="Ir a grupo ' + (i + 1) + '"></button>')
                         .appendTo($dots)
-                        .on('click', (function(i) { return function() { goTo(i); restart(); }; })(i));
+                        .on('click', (function(i) { return function() { goTo(i); startAutoplay(); }; })(i));
                 }
             }
 
@@ -377,25 +381,45 @@
                 $track.css('transform', 'translateX(' + (-index * slideWidth) + 'px)');
                 $carousel.find('.about-gallery-prev').prop('disabled', index === 0);
                 $carousel.find('.about-gallery-next').prop('disabled', index === max);
-                $dots.find('.about-gallery-dot').removeClass('active').eq(index).addClass('active');
+                $dots.find('.about-gallery-dot').removeClass('active').removeAttr('aria-current').eq(index).addClass('active').attr('aria-current', 'true');
             }
 
             function goTo(i) { index = i; update(); }
             function next() { goTo(index >= maxIndex() ? 0 : index + 1); }
             function prev() { goTo(index <= 0 ? maxIndex() : index - 1); }
-            function restart() { clearInterval(timer); timer = setInterval(next, 4500); }
+            function stopAutoplay() { clearInterval(timer); }
+            function startAutoplay() {
+                stopAutoplay();
+                if (!reduceMotion) timer = setInterval(next, 4500);
+            }
 
-            $carousel.find('.about-gallery-next').on('click', function() { next(); restart(); });
-            $carousel.find('.about-gallery-prev').on('click', function() { prev(); restart(); });
+            $carousel.find('.about-gallery-next').on('click', function() { next(); startAutoplay(); });
+            $carousel.find('.about-gallery-prev').on('click', function() { prev(); startAutoplay(); });
             $viewport.on('keydown', function(e) {
-                if (e.key === 'ArrowRight') { e.preventDefault(); next(); restart(); }
-                if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); restart(); }
+                if (e.key === 'ArrowRight') { e.preventDefault(); next(); startAutoplay(); }
+                if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); startAutoplay(); }
             });
             $(window).on('resize', function() { renderDots(); update(); });
 
+            $carousel.on('mouseenter', stopAutoplay);
+            $carousel.on('mouseleave', startAutoplay);
+            $carousel.on('focusin', stopAutoplay);
+            $carousel.on('focusout', function(e) {
+                if (this.contains(e.relatedTarget)) return;
+                startAutoplay();
+            });
+            if (motionQuery) {
+                var onMotionChange = function(e) {
+                    reduceMotion = e.matches;
+                    if (reduceMotion) stopAutoplay(); else startAutoplay();
+                };
+                if (motionQuery.addEventListener) motionQuery.addEventListener('change', onMotionChange);
+                else if (motionQuery.addListener) motionQuery.addListener(onMotionChange);
+            }
+
             renderDots();
             update();
-            restart();
+            startAutoplay();
 
             $('.ir-arriba').click(function() { $('body, html').animate({ scrollTop: 0 }, 300); });
             $(window).scroll(function() {
