@@ -10,6 +10,7 @@
 
     <link rel="manifest" href="site.webmanifest">
     <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <link rel="preload" as="image" href="assets/img/hero/slider21.webp" fetchpriority="high">
 
     <script src="https://code.iconify.design/2/2.0.4/iconify.min.js" defer></script> <!-- para icono de google my business y linkedin -->
     <!-- CSS here -->
@@ -173,7 +174,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-6 mb-4 mb-lg-0">
                         <div class="we-create-img-wrap">
-                            <img src="assets/img/hero/we-create.jpg" alt="Equipo OWN en trabajo" class="we-create-img-main">
+                            <img src="assets/img/hero/we-create.jpg" alt="Equipo OWN en trabajo" class="we-create-img-main" loading="lazy" decoding="async" width="536" height="582">
                         </div>
                     </div>
                     <div class="col-lg-6">
