@@ -50,7 +50,7 @@
                     <div class="col-lg-8">
                         <div class="section-tittle text-center">
                             <span class="section-kicker">Qué hacemos</span>
-							<h2>Nuestros Servicios</h2>
+							<h1>Nuestros Servicios</h1>
                             <p>Soluciones técnicas y ambientales adaptadas a las necesidades de cada cliente.</p>
 						</div>
                     </div>
@@ -70,7 +70,7 @@
                             <div class="col-md-2 d-none d-lg-block rombo1 mt-3">
                             </div>
                             <div class="generating-cap" id="analisis" name="analisis">
-                                <h4>Realización de análisis químicos</h4>
+                                <h2>Realización de análisis químicos</h2>
                                 <p> <b style="color: #2b4b80 ">Agua y efluentes líquidos:</b><br>
                                     Caracterización de efluentes de plantas industriales, cloacales | Análisis físico químicos
                                     Análisis completo de aguas de consumo según C.A.A. | Controles microbiológicos.<br>
@@ -93,7 +93,7 @@
                              <div class="col-md-2 d-none d-lg-block rombo2 mt-3">
                             </div>
                             <div class="generating-cap" id="procesos" name="procesos">
-                                <h4>Procesos Químicos</h4>
+                                <h2>Procesos Químicos</h2>
                                 <p>
                                 <b style="color: #2b4b80 ">Servicios de monitoreo </b>de agua, efluentes, suelos y residuos, emisiones gaseosas y
                                 calidad de aire.<br>
@@ -112,7 +112,7 @@
                              <div class="col-md-2 d-none d-lg-block rombo3 mt-3">
                             </div>
                             <div class="generating-cap" id="capacitacion" name="capacitacion">
-                                <h4 >Capacitación y Entrenamiento</h4>
+                                <h2>Capacitación y Entrenamiento</h2>
                                 <p >
                                 <b style="color: #2b4b80 ">Descripcion:</b>
                                 Capacitación en técnicas y gestión de laboratorios y plantas de tratamiento de efluentes. 
@@ -130,7 +130,7 @@
                              <div class="col-md-2 d-none d-lg-block rombo5 mt-3">
                             </div>
                             <div class="generating-cap" id="consultoria" name="consultoria">
-                                <h4>Consultoría y Soporte</h4>
+                                <h2>Consultoría y Soporte</h2>
                                 <p >
                                 Asesoramiento en protocolos de toma y preparación de muestras.
                                 Protocolos de análisis químicos. Redacción y control de procedimientos. 
@@ -151,7 +151,7 @@
                              <div class="col-md-2 d-none d-lg-block rombo6 mt-3">
                             </div>
                             <div class="generating-cap" id="certificaciones" name="certificaciones">
-                                <h4>Certificaciones ISO</h4>
+                                <h2>Certificaciones ISO</h2>
                                 <p >
                                     Diseño e implementación de Sistemas de Gestión bajo normas
                                     ISO 9001, ISO 14001 e ISO 17025.
@@ -167,7 +167,7 @@
                              <div class="col-md-2 d-none d-lg-block rombo6 mt-3">
                             </div>
                             <div class="generating-cap" id="soluciones" name="soluciones">
-                                <h4>Soluciones Ambientales</h4>
+                                <h2>Soluciones Ambientales</h2>
                                 <p>Diagramación, diseño, puesta en marcha y operación de plantas potabilizadoras de
                                     agua y plantas de tratamiento de efluentes | Optimización de procesos biológicos.
                                     Mantenimiento integral de plantas de tratamiento | Informes y Evaluaciones de

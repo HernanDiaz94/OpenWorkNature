@@ -89,7 +89,7 @@
                         <div class="single-do text-center mb-30 naranja">
                             <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4>Análisis de Metales</h4>
+                                <h3>Análisis de Metales</h3>
                                 <p>Diagramación, puesta en marcha y operación de laboratorios químicos. Provisión de mano de obra especializada para la operación de laboratorios y plantas de tratamiento de aguas y efluentes. </p>
                             </div>
                             <div class="do-btn">
@@ -101,7 +101,7 @@
                         <div class="single-do text-center mb-30 naranja2">
                             <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4>Procesos Químicos</h4>
+                                <h3>Procesos Químicos</h3>
                                 <p>Servicio de monitoreo y análisis químicos de agua y efluentes, suelos y residuos,
                                     emisiones gaseosas y calidad de aire. Optimización y desarrollo de técnicas
                                     analíticas para laboratorio de análisis químicos. </p>
@@ -115,7 +115,7 @@
                         <div class="single-do text-center mb-30 naranja3">
                             <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4>Capacitación y Entrenamiento</h4>
+                                <h3>Capacitación y Entrenamiento</h3>
                                 <p>Capacitación en técnicas y gestión de laboratorios y plantas de tratamiento de efluentes. Diseño de cursos adaptados a los requerimientos del cliente. Modalidad in situ - on line.</p>
                             </div>
                             <div class="do-btn">
@@ -129,7 +129,7 @@
                         <div class="single-do text-center mb-30 azul">
                             <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4>Consultoría y Soporte</h4>
+                                <h3>Consultoría y Soporte</h3>
                                 <p>Asesoramiento en protocolos de toma y preparación de muestras y análisis químicos. Redacción y control de procedimientos. Soporte para acreditación de análisis químicos y certificación de procesos.</p>
                             </div>
                             <div class="do-btn">
@@ -141,7 +141,7 @@
                         <div class="single-do  text-center mb-30 azul2">
                             <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4>Certificaciones ISO</h4>
+                                <h3>Certificaciones ISO</h3>
                                 <p>Diseño e implementación de Sistemas de Gestión bajo normas IRAM-ISO 9001, IRAM-ISO 14001 e ISO/IEC 17025. Sistemas integrados de gestión de laboratorios y plantas de efluentes. Enfoque basado en procesos.</p>
                             </div>
                             <div class="do-btn">
@@ -153,7 +153,7 @@
                         <div class="single-do text-center mb-30 azul3">
                             <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4>Soluciones Ambientales</h4>
+                                <h3>Soluciones Ambientales</h3>
                                 <p>Diagramación, puesta en marcha y operación de plantas de agua y plantas de tratamiento de efluentes. Informes EIA-IIA. Actividades fundadas en el desarrollo sustentable.</p>
                             </div>
                             <div class="do-btn">
@@ -200,8 +200,8 @@
                 <div class="row align-items-center">
 
                     <!-- No colocar  fotos PNG por que en la transcicion de logos se ve mal-->
-                    <div id="myCarousel" class="carousel slide w-100" data-ride="carousel" data-interval="6000">
-                        <div class="carousel-inner w-100" role="listbox">
+                    <div id="myCarousel" class="carousel slide w-100" data-ride="carousel" data-interval="6000" role="region" aria-label="Clientes que confían en nosotros">
+                        <div class="carousel-inner w-100">
 
                             <div class="carousel-item active">
                                 <div class="col-lg-2 col-md-6">

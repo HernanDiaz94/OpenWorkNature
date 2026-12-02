@@ -68,6 +68,7 @@ if (isset($_GET['c'], $_GET['m'])) {
 
     </header>
 
+    <main>
     <!-- Slider Area Start-->
 		<div class="haveAproject2 mb-5">
             <div class="container">
@@ -75,7 +76,7 @@ if (isset($_GET['c'], $_GET['m'])) {
                     <div class="col-lg-8">
                         <div class="section-tittle text-center">
                             <span class="section-kicker">Hablemos</span>
-							<h2>Contactate</h2>
+							<h1>Contactate</h1>
                             <p>Estamos listos para asesorarte y responder tu consulta.</p>
 						</div>
                     </div>
@@ -174,7 +175,8 @@ if (isset($_GET['c'], $_GET['m'])) {
             </div>
         </section>
     <!-- ================ contact section end ================= -->
-    
+
+    </main>
 
     <footer>
 

@@ -22,6 +22,18 @@
       });
     };
 
+    /* Slicknav aplica un patron ARIA de menu invalido (role=menu/menuitem).
+       Se neutralizan esos roles para que el menu movil sea una lista de enlaces
+       valida; los enlaces ya tienen tabindex gestionado por el plugin. */
+    function cleanSlicknavAria() {
+      $('.slicknav_nav').removeAttr('role');
+      $('.slicknav_nav [role="menu"], .slicknav_nav [role="menuitem"]').removeAttr('role');
+    }
+    cleanSlicknavAria();
+    $(document).on('click', '.slicknav_btn, .slicknav_item', function () {
+      window.setTimeout(cleanSlicknavAria, 0);
+    });
+
 
 /* 3. MainSlider-1 */
     function mainSlider() {
