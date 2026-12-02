@@ -215,6 +215,10 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
   margin: 0 0 16px;
   padding: 0;
 }
+/* Evita que el kicker del hero se parta en dos lineas (tablet/movil) */
+@media (min-width: 360px) {
+  .slider-area .hero__caption .hero-kicker { white-space: nowrap; }
+}
 @media (max-width: 767px) { .haveAproject2 { padding: 52px 0 !important; } .section-tittle { margin-bottom: 36px; } }
 
 /* Home hero */
