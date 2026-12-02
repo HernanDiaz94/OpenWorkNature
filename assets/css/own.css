@@ -530,6 +530,28 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
 .carousel-inner .carousel-item.active, .carousel-inner .carousel-item-next, .carousel-inner .carousel-item-prev { display: flex; }
 .carousel-inner .carousel-item-right, .carousel-inner .carousel-item-left { transform: translateX(0); }
 
+/* Logos de clientes: grilla responsive dentro del carrusel.
+   Antes en tablet cada slide mostraba 1-2 logos con grandes espacios vacios. */
+.tips-triks-area .carousel-inner .carousel-item > div {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+@media (max-width: 575.98px) {
+  .tips-triks-area .carousel-inner .carousel-item > div { flex: 0 0 25%; max-width: 25%; }
+}
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .tips-triks-area .carousel-inner .carousel-item > div { flex: 0 0 20%; max-width: 20%; }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .tips-triks-area .carousel-inner .carousel-item > div { flex: 0 0 16.6667%; max-width: 16.6667%; }
+}
+@media (min-width: 992px) {
+  .tips-triks-area .carousel-inner .carousel-item > div { flex: 0 0 14.2857%; max-width: 14.2857%; }
+}
+
 /* Accesibilidad: contraste AA de enlaces utilitarios sobre fondo claro */
 .text-primary { color: #0b5ed7 !important; }
 .text-primary:hover, .text-primary:focus { color: #0a53be !important; }
