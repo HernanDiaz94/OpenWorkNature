@@ -352,9 +352,9 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
 
 /* About */
 .choose-best { padding-top: 72px; }
-.choose-best .section-tittle { margin-bottom: 24px; }
+.choose-best .section-tittle { margin-bottom: 32px; }
 .sample-text-area { padding: 0 0 56px; }
-.sample-text-area p, .sample-text { font-size: 16px; line-height: 1.9; color: #556a85; margin-bottom: 16px; }
+.sample-text-area p, .sample-text { font-size: 16px; line-height: 1.9; color: #556a85; margin-bottom: 20px; }
 .section-top-border { padding: 48px 0; border-top: 1px solid #e3ebf3; }
 .section-top-border h3 { font-size: 30px; font-weight: 700; color: #1f3f6e; margin-bottom: 28px; }
 .contact-info .media-body h3 { font-size: 18px; color: #244676; margin-bottom: 4px; font-weight: 600; }
@@ -372,7 +372,7 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
 .about-gallery-nav:hover:not(:disabled) { background: var(--own-primary); color: #fff; transform: translateY(-1px); }
 .about-gallery-nav:disabled { opacity: .45; cursor: default; }
 .about-gallery-nav i { font-size: 16px; line-height: 1; }
-.about-gallery-dots { display: flex; justify-content: center; gap: 8px; margin-top: 24px; }
+.about-gallery-dots { display: flex; justify-content: center; gap: 8px; margin-top: 28px; }
 .about-gallery-dot { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: #c7d8ea; cursor: pointer; transition: all .2s ease; }
 .about-gallery-dot.active, .about-gallery-dot:hover { background: var(--own-primary); transform: scale(1.15); }
 @media (max-width: 1199px) {
@@ -420,7 +420,11 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
 /* Staff & Inscripciones (About) */
 .team-area { background: #fff; }
 .team-area--alt { background: #f2f6fb; border-top: 1px solid #e3ebf3; border-bottom: 1px solid #e3ebf3; }
-.staff-grid, .inscripciones-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.team-area.section-padding30, .inscripciones-area.section-padding30 { padding: 64px 0; }
+@media (max-width: 767px) {
+  .team-area.section-padding30, .inscripciones-area.section-padding30 { padding: 48px 0; }
+}
+.staff-grid, .inscripciones-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; }
 .staff-grid--permanent { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); max-width: 900px; margin: 0 auto; }
 .staff-grid--associate { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .staff-card {
