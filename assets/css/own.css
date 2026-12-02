@@ -423,8 +423,8 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
   color: #1f3f6e !important; -webkit-text-stroke: 0 !important; font-size: clamp(30px, 3.5vw, 44px); line-height: 1.25; margin-bottom: 12px; font-weight: 700;
 }
 .proyect-caption p, .wantToWork-caption p { color: #5d7088 !important; font-size: 17px; margin: 0; font-weight: 400 !important; }
-.proyect-btn-wrap { text-align: left; }
-@media (max-width: 991px) { .proyect-banner, .haveAproject { padding: 40px 28px !important; text-align: center; } .proyect-btn-wrap { text-align: center !important; margin-bottom: 8px; } }
+.haveAproject .proyect-btn-wrap { text-align: center !important; float: none !important; }
+@media (max-width: 991px) { .proyect-banner, .haveAproject { padding: 40px 28px !important; text-align: center; } .haveAproject .proyect-btn-wrap { margin-bottom: 8px; } }
 
 /* Staff & Inscripciones (About) */
 .team-area { background: #fff; }
