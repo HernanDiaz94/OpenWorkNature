@@ -33,8 +33,10 @@ if (isset($_GET['c'], $_GET['m'])) {
     <meta name="description" content="Contactá a OWN Consultoría para solicitar presupuesto o realizar consultas sobre servicios ambientales, análisis químicos y certificaciones.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- <link rel="manifest" href="site.webmanifest"> -->
+    <link rel="manifest" href="site.webmanifest">
 	<link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+	<link rel="apple-touch-icon" href="assets/img/icons/icon-192.png">
+	<meta name="theme-color" content="#1f3f6e">
     <!-- Place favicon.ico in the root directory -->
 
    <!-- CSS here -->

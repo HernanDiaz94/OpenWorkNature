@@ -10,6 +10,8 @@
 
     <link rel="manifest" href="site.webmanifest">
     <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/img/icons/icon-192.png">
+    <meta name="theme-color" content="#1f3f6e">
     <link rel="preload" as="image" href="assets/img/hero/slider21Nosotros.webp" fetchpriority="high">
 
     <!-- CSS here -->

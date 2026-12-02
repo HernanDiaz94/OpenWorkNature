@@ -13,3 +13,6 @@
 <FilesMatch "^folleto_old.+\.pdf$">
     Require all denied
 </FilesMatch>
+
+# Tipos MIME
+AddType application/manifest+json .webmanifest
