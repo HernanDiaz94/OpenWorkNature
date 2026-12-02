@@ -17,7 +17,8 @@
       menu.slicknav({
         prependTo: ".mobile_menu",
         closedSymbol: '+',
-        openedSymbol:'-'
+        openedSymbol:'-',
+        closeOnClick: true
       });
     };
 
@@ -136,7 +137,7 @@
 
 /* 5. Gallery Active */
     var client_list = $('.completed-active');
-    if(client_list.length){
+    if(client_list.length && $.fn.owlCarousel){
       client_list.owlCarousel({
         slidesToShow: 2,
         slidesToScroll: 1,
@@ -169,7 +170,7 @@
 
 /* 6. Nice Selectorp  */
   var nice_Select = $('select');
-    if(nice_Select.length){
+    if(nice_Select.length && $.fn.niceSelect){
       nice_Select.niceSelect();
     }
 
@@ -220,14 +221,17 @@
     
 // 11. ---- Mailchimp js --------//  
     function mailChimp() {
-      $('#mc_embed_signup').find('form').ajaxChimp();
+      var $form = $('#mc_embed_signup').find('form');
+      if ($form.length && $.fn.ajaxChimp) {
+        $form.ajaxChimp();
+      }
     }
     mailChimp();
 
 
 // 12 Pop Up Img
     var popUp = $('.single_gallery_part, .img-pop-up');
-      if(popUp.length){
+      if(popUp.length && $.fn.magnificPopup){
         popUp.magnificPopup({
           type: 'image',
           gallery:{

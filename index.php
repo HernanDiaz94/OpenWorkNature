@@ -11,10 +11,7 @@
     <link rel="manifest" href="site.webmanifest">
     <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
 
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
-    <script src="https://code.iconify.design/2/2.0.4/iconify.min.js"></script> <!-- para icono de google my business y linkedin -->
+    <script src="https://code.iconify.design/2/2.0.4/iconify.min.js" defer></script> <!-- para icono de google my business y linkedin -->
     <!-- CSS here -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
@@ -57,22 +54,18 @@
             <div class="slider-active">
                 <div class="single-slider slider-height d-flex align-items-center" data-background="assets/img/hero/slider21.webp">  <!--Imagen de portada de inicio lado derecho -->
                     <div class="container">
-                        <div class="row d-flex align-items-center">
-                            <div class="col-lg-8 col-md-6 col-sm-12 d-none d-md-block">
+                        <div class="row d-flex align-items-center justify-content-md-end">
+                            <div class="col-xl-5 col-lg-6 col-md-8 col-sm-12 hero-caption-col">
                                 <div class="hero__caption">
-                                    <!-- <img src="assets/img/hero/Logo2.png" alt="logoAltOWN"> -->
-                                </div>
-                            </div>
-                            <div class="col-lg-4 col-md-6 col-sm-12 hero-caption-col">
-                                <div class="hero__caption">
-                                    <p>
-                                        <h2 class="text-uppercase hero-home-title" data-animation="fadeInLeft" data-delay=".6s">
-                                            Nos adaptamos a las necesidades de nuestros clientes en cualquiera de las etapas del proceso productivo.
-                                        </h2>
+                                    <p class="hero-kicker" data-animation="fadeInLeft" data-delay=".4s">Consultoría ambiental y técnica</p>
+                                    <h1 class="hero-home-title" data-animation="fadeInLeft" data-delay=".6s">
+                                        Soluciones confiables para cada etapa de tu proceso productivo.
+                                    </h1>
+                                    <p class="hero-lead" data-animation="fadeInLeft" data-delay=".7s">
+                                        Acompañamos a la industria con análisis químicos, gestión ambiental y soporte especializado.
                                     </p>
-                                    <!-- Hero-btn -->
-                                    <div class="hero__btn text-center" data-animation="fadeInLeft" data-delay=".6s">
-                                        <a href="contact.php" class="btn hero-btn">Contactate</a>
+                                    <div class="hero__btn" data-animation="fadeInLeft" data-delay=".8s">
+                                        <a href="contact.php" class="btn hero-btn">Solicitar presupuesto</a>
                                     </div>
                                 </div>
                             </div>
@@ -96,11 +89,9 @@
                 <div class="row">
                     <div class="col-lg-4 col-md-6">
                         <div class="single-do text-center mb-30 naranja">
-                            <!--<div class="do-icon">
-                                <span  class="flaticon-tasks" style="color:#ed7d31"></span>
-                            </div>-->
+                            <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4 style="color:#ee7f30">Análisis de Metales</h4>
+                                <h4>Análisis de Metales</h4>
                                 <p>Diagramación, puesta en marcha y operación de laboratorios químicos. Provisión de mano de obra especializada para la operación de laboratorios y plantas de tratamiento de aguas y efluentes. </p>
                             </div>
                             <div class="do-btn">
@@ -110,11 +101,9 @@
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="single-do text-center mb-30 naranja2">
-                            <!-- <div class="do-icon">
-                                <span  class="flaticon-tasks" style="color:#ffa739"></span>
-                            </div>-->
+                            <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4 style="color:#f8aa45">Procesos Químicos</h4>
+                                <h4>Procesos Químicos</h4>
                                 <p>Servicio de monitoreo y análisis químicos de agua y efluentes, suelos y residuos,
                                     emisiones gaseosas y calidad de aire. Optimización y desarrollo de técnicas
                                     analíticas para laboratorio de análisis químicos. </p>
@@ -126,11 +115,9 @@
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="single-do text-center mb-30 naranja3">
-                            <!--<div class="do-icon">
-                                <span  class="flaticon-tasks" style="color:#ffe3a4"></span>
-                            </div>-->
+                            <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4 style="color:#d8a64d">Capacitación y Entrenamiento</h4>
+                                <h4>Capacitación y Entrenamiento</h4>
                                 <p>Capacitación en técnicas y gestión de laboratorios y plantas de tratamiento de efluentes. Diseño de cursos adaptados a los requerimientos del cliente. Modalidad in situ - on line.</p>
                             </div>
                             <div class="do-btn">
@@ -142,11 +129,9 @@
                 <div class="row">
                     <div class="col-lg-4 col-md-6">
                         <div class="single-do text-center mb-30 azul">
-                            <!--<div class="do-icon naranja">
-                                <span  class="naranja" style="color:#ed7d31"></span>
-                            </div>-->
+                            <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4 style="color:#193866"> Consultoría y Soporte</h4>
+                                <h4>Consultoría y Soporte</h4>
                                 <p>Asesoramiento en protocolos de toma y preparación de muestras y análisis químicos. Redacción y control de procedimientos. Soporte para acreditación de análisis químicos y certificación de procesos.</p>
                             </div>
                             <div class="do-btn">
@@ -156,11 +141,9 @@
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="single-do  text-center mb-30 azul2">
-                            <!--  <div class="do-icon">
-                                <span  class="flaticon-tasks" style="color:#ffa739"></span>
-                            </div>-->
+                            <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4 style="color:#295196">Certificaciones ISO</h4>
+                                <h4>Certificaciones ISO</h4>
                                 <p>Diseño e implementación de Sistemas de Gestión bajo normas IRAM-ISO 9001, IRAM-ISO 14001 e ISO/IEC 17025. Sistemas integrados de gestión de laboratorios y plantas de efluentes. Enfoque basado en procesos.</p>
                             </div>
                             <div class="do-btn">
@@ -170,11 +153,9 @@
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="single-do text-center mb-30 azul3">
-                            <!--<div class="do-icon">
-                                <span  class="flaticon-tasks" style="color:#ffe3a4"></span>
-                            </div>-->
+                            <div class="do-icon"><span class="flaticon-tasks"></span></div>
                             <div class="do-caption">
-                                <h4 style="color:#8ea9d4">Soluciones Ambientales</h4>
+                                <h4>Soluciones Ambientales</h4>
                                 <p>Diagramación, puesta en marcha y operación de plantas de agua y plantas de tratamiento de efluentes. Informes EIA-IIA. Actividades fundadas en el desarrollo sustentable.</p>
                             </div>
                             <div class="do-btn">
@@ -187,45 +168,20 @@
         </div>
         <!-- What We do End-->
         <!-- We Create Start -->
-        <div class="we-create-area d-none d-sm-block" style="background-color:#e8e4ec">
-            <div class="container pt-5 pb-5" style="
-				background-image: url(assets/img/hero/we-create.jpg);
-				background-repeat: no-repeat;
-				background-size: contain;
-				margin-left: inherit;">
-                <div class="row d-flex align-items-end">
-                    <div class="col-lg-6 col-md-12">
-                        <!--  <div class="we-create-img">
-                            <img src="assets/img/hero/we-create.png" alt="">
-                        </div>-->
-                    </div>
-                    <div class="col-lg-6 col-md-12">
-                        <div class="we-create-cap pb-5">
-                            <h3 style="color:#f5a63e">Tenemos un PLAN </br></h3>
-                            <h5 style="color:#333">Generamos propuestas y soluciones competentes a nuestros clientes,
-                                dentro del marco del cuidado del medio ambiente y del trabajo colaborativo.</h5>
-                            <a href="contact.php" class="btn mt-3 ">Contactate</a>
-
+        <div class="we-create-area">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <div class="we-create-img-wrap">
+                            <img src="assets/img/hero/we-create.jpg" alt="Equipo OWN en trabajo" class="we-create-img-main">
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-        <div class="we-create-area d-md-none" style="background-color:#ebebed">
-            <div class="container pt-5 pb-5">
-                <div class="row d-flex align-items-end">
-                    <div class="col-lg-6 col-md-12">
-                        <!--  <div class="we-create-img">
-                            <img src="assets/img/hero/we-create.png" alt="">
-                        </div>-->
-                    </div>
-                    <div class="col-lg-6 col-md-12">
-                        <div class="we-create-cap pb-5">
-                            <h3 style="color:#f5a63e">Tenemos un PLAN </br></h3>
-                            <h5 style="color:#333">Generamos propuestas y soluciones competentes a nuestros clientes,
-                                dentro del marco del cuidado del medio ambiente y del trabajo colaborativo.</h5>
-                            <a href="contact.php" class="btn mt-3 ">Contactate</a>
-
+                    <div class="col-lg-6">
+                        <div class="we-create-cap">
+                            <span class="section-kicker">Nuestro enfoque</span>
+                            <h3>Tenemos un plan para tu operación</h3>
+                            <p>Generamos propuestas y soluciones competentes para nuestros clientes, dentro del marco del cuidado del medio ambiente y del trabajo colaborativo.</p>
+                            <a href="contact.php" class="btn">Contactate</a>
                         </div>
                     </div>
                 </div>
@@ -468,13 +424,13 @@
 
 
                         </div>
-                        <a style="background-color:#343a4047" class="carousel-control-prev  w-auto" href="#myCarousel" role="button" data-slide="prev">
+                        <a class="carousel-control-prev w-auto" href="#myCarousel" role="button" data-slide="prev">
                             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="sr-only">Previous</span>
+                            <span class="sr-only">Anterior</span>
                         </a>
-                        <a style="background-color:#343a4047" class="carousel-control-next  w-auto" href="#myCarousel" role="button" data-slide="next">
+                        <a class="carousel-control-next w-auto" href="#myCarousel" role="button" data-slide="next">
                             <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="sr-only">Next</span>
+                            <span class="sr-only">Siguiente</span>
                         </a>
                     </div>
                 </div>
@@ -483,11 +439,7 @@
         <!-- Carousel End -->
 
         <!-- have-project Start-->
-        <div class="have-project d-none d-md-block" 
-            style="background-image: url(assets/img/team/have.jpg);
-            background-repeat: no-repeat;
-            background-size: cover;"
-        >
+        <div class="have-project">
             <?php include "proyect.php" ?>
         </div>
         <!-- have-project End -->
@@ -514,8 +466,6 @@
     <!-- Jquery Slick , Owl-Carousel Plugins -->
     <script src="./assets/js/owl.carousel.min.js"></script>
     <script src="./assets/js/slick.min.js"></script>
-    <!-- Date Picker -->
-    <script src="./assets/js/gijgo.min.js"></script>
     <!-- One Page, Animated-HeadLin -->
     <script src="./assets/js/wow.min.js"></script>
     <script src="./assets/js/animated.headline.js"></script>
@@ -538,8 +488,6 @@
     <script src="./assets/js/main.js"></script>
     <!-- carousel -->
     <script src="./assets/js/carousel.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
     <script>
         $(document).ready(function() {
 

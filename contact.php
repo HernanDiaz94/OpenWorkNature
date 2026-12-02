@@ -74,14 +74,14 @@ if (isset($_GET['c'], $_GET['m'])) {
     </header>
 
     <!-- Slider Area Start-->
-		<div class=" haveAproject2 mb-5">
+		<div class="haveAproject2 mb-5">
             <div class="container">
-
-                <!-- Section-tittle -->
                 <div class="row d-flex justify-content-center">
                     <div class="col-lg-8">
                         <div class="section-tittle text-center">
+                            <span class="section-kicker">Hablemos</span>
 							<h2>Contactate</h2>
+                            <p>Estamos listos para asesorarte y responder tu consulta.</p>
 						</div>
                     </div>
                 </div>

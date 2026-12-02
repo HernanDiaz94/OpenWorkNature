@@ -1,8 +1,9 @@
-	<a href="folleto.pdf" target="_blank" rel="noopener noreferrer"><span class="ir-arriba icon-arrow-up2">
-	<i class="ti-arrow-down"></i> Descargar Folleto</span></a>
+	<a href="folleto.pdf" target="_blank" rel="noopener noreferrer" class="ir-arriba" aria-label="Descargar folleto">
+		<i class="ti-arrow-down"></i> Descargar Folleto
+	</a>
 
- <!-- Header Start -->
-       <div class="header-area header-transparrent " style="position: static !important">
+	<!-- Header Start -->
+	<div class="header-area header-transparrent">
             <div class="main-header header-sticky">
                 <div class="container">
                     <div class="row align-items-center">
@@ -23,12 +24,12 @@
                                         <li><a href="about.php">Nosotros</a></li>
                                         <li><a href="#">Servicios</a>
 											<ul class="submenu">
-                                                <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="uno" href="services.php#analisis">Análisis de Metales</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="dos" href="services.php#procesos">Procesos Químicos</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="tres" href="services.php#capacitacion">Capacitación y Entrenamiento</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#183a66"><a  class="cinco" href="services.php#consultoria">Consultoría y Soporte</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#8eaad4"><a  class="seis" href="services.php#certificaciones">Certificaciones ISO</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#8eaad4"><a  class="siete" href="services.php#soluciones">Soluciones Ambientales</a></li>
+                                                <li><a href="services.php#analisis">Análisis de Metales</a></li>
+                                                <li><a href="services.php#procesos">Procesos Químicos</a></li>
+                                                <li><a href="services.php#capacitacion">Capacitación y Entrenamiento</a></li>
+                                                <li><a href="services.php#consultoria">Consultoría y Soporte</a></li>
+                                                <li><a href="services.php#certificaciones">Certificaciones ISO</a></li>
+                                                <li><a href="services.php#soluciones">Soluciones Ambientales</a></li>
                                               
                                             </ul>
 										</li>
@@ -63,18 +64,4 @@
             </div>
        </div>
         <!-- Header End -->
-		<style>
-.ir-arriba {
-	display:none;
-	padding:10px;
-	background:#2f5596;
-	font-size:12px;
-	color:#fff;
-	cursor:pointer;
-	position: fixed;
-	bottom:100px;
-	right:31px;
-    line-height: 48px;
-	    z-index: 2147483647;
-}
-</style>
+

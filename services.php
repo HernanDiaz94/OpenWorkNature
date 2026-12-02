@@ -48,14 +48,14 @@
 
     <main>
         <!-- Slider Area Start-->
-		<div class=" haveAproject2 mb-5"  id="analisis" name="analisis">
+		<div class="haveAproject2 mb-5" id="servicios-hero">
             <div class="container">
-
-                <!-- Section-tittle -->
                 <div class="row d-flex justify-content-center">
                     <div class="col-lg-8">
-                        <div class="section-tittle text-center" id="analisis" name="analisis">
+                        <div class="section-tittle text-center">
+                            <span class="section-kicker">Qué hacemos</span>
 							<h2>Nuestros Servicios</h2>
+                            <p>Soluciones técnicas y ambientales adaptadas a las necesidades de cada cliente.</p>
 						</div>
                     </div>
                 </div>
@@ -73,7 +73,7 @@
                         <div class="single-generating d-flex mb-30">
                             <div class="col-md-2 d-none d-lg-block rombo1 mt-3">
                             </div>
-                            <div class="generating-cap" id="procesos" name="procesos" >
+                            <div class="generating-cap" id="analisis" name="analisis">
                                 <h4>Realización de análisis químicos</h4>
                                 <p> <b style="color: #2b4b80 ">Agua y efluentes líquidos:</b><br>
                                     Caracterización de efluentes de plantas industriales, cloacales | Análisis físico químicos
@@ -96,8 +96,8 @@
                         <div class="single-generating d-flex mb-30">
                              <div class="col-md-2 d-none d-lg-block rombo2 mt-3">
                             </div>
-                            <div class="generating-cap"  id="insumos" name="insumos"  >
-                                <h4 >Procesos Químicos</h4>
+                            <div class="generating-cap" id="procesos" name="procesos">
+                                <h4>Procesos Químicos</h4>
                                 <p>
                                 <b style="color: #2b4b80 ">Servicios de monitoreo </b>de agua, efluentes, suelos y residuos, emisiones gaseosas y
                                 calidad de aire.<br>
@@ -235,19 +235,9 @@
         </div>
         <!-- Generating End -->
          <!-- have-project Start-->
-         <div class="have-project d-none d-md-block" style="
-    background-image: url(assets/img/team/have.png);
-    background-repeat: no-repeat;
-    background-size: contain;
-    /* margin-left: inherit; */
-    ">
+        <div class="have-project">
 			<?php include "proyect.php" ?>
-        </div>
-         <div class="have-project  d-md-none" style="
-    background-color:#ebebed
-    ">
-			<?php include "proyect.php" ?>
-        </div>		
+        </div>	
         <!-- have-project End -->
 
 
