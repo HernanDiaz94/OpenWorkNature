@@ -417,6 +417,52 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
 .proyect-btn-wrap { text-align: left; }
 @media (max-width: 991px) { .proyect-banner, .haveAproject { padding: 40px 28px !important; text-align: center; } .proyect-btn-wrap { text-align: center !important; margin-bottom: 8px; } }
 
+/* Staff & Inscripciones (About) */
+.team-area { background: #fff; }
+.team-area--alt { background: #f2f6fb; border-top: 1px solid #e3ebf3; border-bottom: 1px solid #e3ebf3; }
+.staff-grid, .inscripciones-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.staff-grid--permanent { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); max-width: 900px; margin: 0 auto; }
+.staff-grid--associate { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.staff-card {
+  display: flex; align-items: flex-start; gap: 16px;
+  background: #fff; border: 1px solid var(--own-border); border-radius: var(--own-radius-sm);
+  padding: 22px; box-shadow: 0 6px 18px rgba(23,43,77,0.05);
+  transition: transform var(--own-transition), box-shadow var(--own-transition), border-color var(--own-transition);
+}
+.staff-card:hover { transform: translateY(-2px); box-shadow: var(--own-shadow); border-color: #c9d9ea; }
+.staff-card__icon {
+  flex: 0 0 46px; width: 46px; height: 46px; border-radius: 12px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--own-accent-soft); color: var(--own-primary) !important;
+}
+.staff-card__icon i { font-size: 22px; line-height: 1; }
+.staff-card__body { flex: 1 1 auto; min-width: 0; }
+.staff-card h3 { font-size: 17px; line-height: 1.35; margin: 0 0 4px; color: #1f3f6e; font-weight: 600; }
+.staff-card p { margin: 0; font-size: 14px; line-height: 1.5; color: #55657a; }
+.staff-card--compact { align-items: center; padding: 16px 18px; }
+.staff-card--compact h3 { margin: 0; font-size: 15px; font-weight: 500; }
+.inscripciones-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.inscripcion-card {
+  display: flex; gap: 14px; align-items: flex-start; padding: 20px 22px;
+  border: 1px solid var(--own-border); border-radius: var(--own-radius-sm);
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+}
+.inscripcion-card__icon {
+  flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: rgba(31,79,143,0.1); color: var(--own-primary) !important;
+}
+.inscripcion-card__icon i { font-size: 18px; line-height: 1; }
+.inscripcion-card h3 { font-size: 15px; line-height: 1.5; margin: 0; color: #244676; font-weight: 600; }
+@media (max-width: 575px) {
+  .staff-card { padding: 18px; }
+  .staff-card__icon { flex-basis: 42px; width: 42px; height: 42px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .staff-card { transition: none; }
+  .staff-card:hover { transform: none; }
+}
+
 /* Footer */
 .footer-bottom-area.footer-bg { background: #1c355d !important; padding: 36px 0; margin-top: 0 !important; }
 .footer-border { border: 0 !important; padding: 0 !important; }

@@ -143,182 +143,140 @@
                 <div class="about-gallery-dots" aria-label="Paginación de galería"></div>
             </div>
         </section>
-        <!-- Start Align Area -->
-        <div class="whole-wrap">
-            <div class="container box_1170">
-                <div class="section-top-border">
-                    <h3 class="mb-30">Staff Permanente</h3>
-                    <div class="row">
-                        <div class="col-md-6">
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-user"></i></span>
-                                <div class="media-body">
-                                    <h3>Gonzalo Morales</h3>
-                                    <p>Lic. en Biotecnología</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-6 mt-sm-20 ">
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-user"></i></span>
-                                <div class="media-body">
-                                    <h3>Virginia Córdoba</h3>
-                                    <p>Mgter. en Conservación y Gestión Ambiental - Bióloga</p>
-                                </div>
-                            </div>
+        <!-- Start Staff Area -->
+        <section class="team-area section-padding30">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="section-tittle text-center">
+                            <span class="section-kicker">Equipo</span>
+                            <h2>Staff Permanente</h2>
                         </div>
                     </div>
                 </div>
-                <div class="section-top-border ">
-                    <h3 class="mb-30">Staff Asociado</h3>
-                    <div class="row">
-                        <div class="col-md-3">
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="1-item">
-                                    <h3>Lic. en Ciencias Biológicas</h3><br>
-                                </div>
-
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="2-item">
-                                    <h3>Lic. en Biotecnología</h3><br>
-                                </div>
-
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="3-item">
-                                    <h3>Lic. en Geología</h3><br>
-                                </div>
-
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="4-item">
-                                    <h3>Lic. en Geografía</h3><br>
-                                </div>
-                            </div>
+                <ul class="staff-grid staff-grid--permanent">
+                    <li class="staff-card">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-user"></i></span>
+                        <div class="staff-card__body">
+                            <h3>Gonzalo Morales</h3>
+                            <p>Lic. en Biotecnología</p>
                         </div>
-
-                        <div class="col-md-3">
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="5-item">
-                                    <h3>Lic. en Química</h3><br>
-                                </div>
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="6-item">
-                                    <h3>Lic. en Gestión Ambiental</h3><br>
-                                </div>
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="7-item">
-                                    <h3>Lic. en Recursos Naturales</h3><br>
-                                </div>
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="8-item">
-                                    <h3>Lic. en Comunicación Social</h3><br>
-                                </div>
-                            </div>
+                    </li>
+                    <li class="staff-card">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-user"></i></span>
+                        <div class="staff-card__body">
+                            <h3>Virginia Córdoba</h3>
+                            <p>Mgter. en Conservación y Gestión Ambiental - Bióloga</p>
                         </div>
-
-                        <div class="col-md-3">
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="9-item">
-                                    <h3>Lic. en Higiene y Seguridad</h3><br>
-                                </div>
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body">
-                                    <h3>Ing. Agrimensor</h3><br>
-                                </div>
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="10-item">
-                                    <h3>Ing. Civil</h3><br>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="col-md-3">
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="11-item">
-                                    <h3>Topógrafo</h3><br>
-                                </div>
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="12-item">
-                                    <h3>Logística Integral</h3><br>
-                                </div>
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-layout-grid3-alt" style="color: #2b4b80;"></i></span>
-                                <div class="media-body" id="13-item">
-                                    <h3>Arquitecto</h3><br>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </div>
-        </div>
+        </section>
 
-        <!-- End Align Area -->
-        <!-- Start ARCHIVOS INSCRIPCIONES -->
-        <div class="whole-wrap">
-            <div class="container box_1170">
-                <div class="section-top-border">
-                    <h3 class="mb-30">Inscripciones</h3>
-                    <div class="row">
-                        <div class="col-md-12">
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-file"></i></span>
-                                <div class="media-body mt-1">
-                                    <h3>Registro INPI- Intituto Nacional de la Propiedad Industrial</h3>
-                                </div>
-                                
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-file"></i></span>
-                                <div class="media-body mt-1">
-                                    <h3>Registro de Proveedores de Empresas Mineras</h3>
-                                </div>
-                                
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-file"></i></span>
-                                <div class="media-body mt-1">
-                                    <h3>Certificado de inscripcion en la Direccion Provincial de Gestion Ambiental (DPGA) </h3>
-                                </div>
-                                
-                            </div>
-                            <div class="media contact-info">
-                                <span class="contact-info__icon" aria-hidden="true"><i class="ti-file"></i></span>
-                                <div class="media-body mt-1">
-                                    <h3>Constancia de inscripcion DPGA</h3>
-                                </div>
-                                
-                            </div>
+        <section class="team-area team-area--alt section-padding30">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="section-tittle text-center">
+                            <span class="section-kicker">Especialidades</span>
+                            <h2>Staff Asociado</h2>
                         </div>
                     </div>
                 </div>
+                <ul class="staff-grid staff-grid--associate">
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Lic. en Ciencias Biológicas</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Lic. en Biotecnología</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Lic. en Geología</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Lic. en Geografía</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Lic. en Química</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Lic. en Gestión Ambiental</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Lic. en Recursos Naturales</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Lic. en Comunicación Social</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Lic. en Higiene y Seguridad</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Ing. Agrimensor</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Ing. Civil</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Topógrafo</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Logística Integral</h3>
+                    </li>
+                    <li class="staff-card staff-card--compact">
+                        <span class="staff-card__icon" aria-hidden="true"><i class="ti-layout-grid3-alt"></i></span>
+                        <h3>Arquitecto</h3>
+                    </li>
+                </ul>
             </div>
-        </div>
+        </section>
+        <!-- End Staff Area -->
 
-        <!-- End ARCHIVOS INSCRIPCIONES -->
+        <!-- Start Inscripciones -->
+        <section class="inscripciones-area section-padding30">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="section-tittle text-center">
+                            <span class="section-kicker">Habilitaciones</span>
+                            <h2>Inscripciones</h2>
+                        </div>
+                    </div>
+                </div>
+                <ul class="inscripciones-grid">
+                    <li class="inscripcion-card">
+                        <span class="inscripcion-card__icon" aria-hidden="true"><i class="ti-file"></i></span>
+                        <h3>Registro INPI - Instituto Nacional de la Propiedad Industrial</h3>
+                    </li>
+                    <li class="inscripcion-card">
+                        <span class="inscripcion-card__icon" aria-hidden="true"><i class="ti-file"></i></span>
+                        <h3>Registro de Proveedores de Empresas Mineras</h3>
+                    </li>
+                    <li class="inscripcion-card">
+                        <span class="inscripcion-card__icon" aria-hidden="true"><i class="ti-file"></i></span>
+                        <h3>Certificado de inscripción en la Dirección Provincial de Gestión Ambiental (DPGA)</h3>
+                    </li>
+                    <li class="inscripcion-card">
+                        <span class="inscripcion-card__icon" aria-hidden="true"><i class="ti-file"></i></span>
+                        <h3>Constancia de inscripción DPGA</h3>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!-- End Inscripciones -->
 
     </main>
     <footer>
