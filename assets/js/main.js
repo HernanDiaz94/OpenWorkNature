@@ -217,6 +217,7 @@
       animationInSpeed: 200, // Animation in speed (ms)
       animationOutSpeed: 200, // Animation out speed (ms)
       scrollText: '<i class="ti-arrow-up"></i>', // Text for element
+      scrollTitle: 'Volver arriba', // Accessible name for the button
       activeOverlay: false, // Set CSS color to display scrollUp active point, e.g '#00FFFF'
     });
 

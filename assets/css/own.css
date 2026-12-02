@@ -486,11 +486,11 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
 
 /* Floating CTA */
 .ir-arriba {
-  display: none; padding: 12px 18px; background: var(--own-accent); font-size: 13px; font-weight: 600; color: #fff !important;
+  display: none; padding: 12px 18px; background: #b45309; font-size: 13px; font-weight: 600; color: #fff !important;
   cursor: pointer; position: fixed; bottom: 84px; right: 24px; line-height: 1.4; z-index: 2147483647; border-radius: 999px; box-shadow: 0 8px 24px rgba(233,128,45,0.35);
   text-decoration: none !important;
 }
-.ir-arriba:hover { background: #d9711f; color: #fff !important; transform: translateY(-1px); }
+.ir-arriba:hover { background: #9a4407; color: #fff !important; transform: translateY(-1px); }
 .ir-arriba i { margin-right: 6px; }
 
 /* scrollUp button - keep below floating CTA */
@@ -514,14 +514,22 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
   #scrollUp { right: 16px !important; bottom: 16px !important; }
 }
 
-/* Carousel structural rules kept */
-@media (min-width: 768px) {
-  .carousel-inner .carousel-item-right.active, .carousel-inner .carousel-item-next { transform: translateX(50%); }
-  .carousel-inner .carousel-item-left.active, .carousel-inner .carousel-item-prev { transform: translateX(-50%); }
+/* Carousel structural rules kept: cada transicion avanza exactamente un logo */
+@media (max-width: 575.98px) {
+  .carousel-inner .carousel-item-right.active, .carousel-inner .carousel-item-next { transform: translateX(25%); }
+  .carousel-inner .carousel-item-left.active, .carousel-inner .carousel-item-prev { transform: translateX(-25%); }
+}
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .carousel-inner .carousel-item-right.active, .carousel-inner .carousel-item-next { transform: translateX(20%); }
+  .carousel-inner .carousel-item-left.active, .carousel-inner .carousel-item-prev { transform: translateX(-20%); }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .carousel-inner .carousel-item-right.active, .carousel-inner .carousel-item-next { transform: translateX(16.6667%); }
+  .carousel-inner .carousel-item-left.active, .carousel-inner .carousel-item-prev { transform: translateX(-16.6667%); }
 }
 @media (min-width: 992px) {
-  .carousel-inner .carousel-item-right.active, .carousel-inner .carousel-item-next { transform: translateX(33%); }
-  .carousel-inner .carousel-item-left.active, .carousel-inner .carousel-item-prev { transform: translateX(-33%); }
+  .carousel-inner .carousel-item-right.active, .carousel-inner .carousel-item-next { transform: translateX(14.2857%); }
+  .carousel-inner .carousel-item-left.active, .carousel-inner .carousel-item-prev { transform: translateX(-14.2857%); }
 }
 @media (max-width: 768px) {
   .carousel-inner .carousel-item>div { display: none; }
