@@ -23,7 +23,7 @@
     <link rel="stylesheet" href="assets/css/themify-icons.css">
     <link rel="stylesheet" href="assets/css/slick.css">
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/own.css">
+    <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
     <link rel="stylesheet" href="assets/css/responsive.css">
 
 
@@ -301,7 +301,7 @@
     <script src="./assets/js/jquery.scrollUp.min.js"></script>
     <script src="./assets/js/jquery.sticky.js"></script>
     <script src="./assets/js/plugins.js"></script>
-    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/main.js?v=<?= filemtime(__DIR__ . '/assets/js/main.js') ?>"></script>
     <script>
         $(function() {
             var $carousel = $('.about-gallery-carousel');

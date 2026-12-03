@@ -46,7 +46,7 @@ if (isset($_GET['c'], $_GET['m'])) {
    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
    <link rel="stylesheet" href="assets/css/themify-icons.css">
    <link rel="stylesheet" href="assets/css/style.css">
-   <link rel="stylesheet" href="assets/css/own.css">
+   <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
    <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
 
@@ -215,7 +215,7 @@ if (isset($_GET['c'], $_GET['m'])) {
         
 		<!-- Jquery Plugins, main Jquery -->	
         <script src="./assets/js/plugins.js"></script>
-        <script src="./assets/js/main.js"></script>
+        <script src="./assets/js/main.js?v=<?= filemtime(__DIR__ . '/assets/js/main.js') ?>"></script>
         <script>
 $(document).ready(function(){
 
