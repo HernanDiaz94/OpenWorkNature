@@ -569,3 +569,14 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
 /* Accesibilidad: contraste AA de enlaces utilitarios sobre fondo claro */
 .text-primary { color: #0b5ed7 !important; }
 .text-primary:hover, .text-primary:focus { color: #0a53be !important; }
+/* Galería: tarjetas verticales 3:4, la misma proporción de las fotos, para no recortarlas */
+.about-gallery-slide img { width: 100%; height: auto; aspect-ratio: 3 / 4; max-height: 470px; object-fit: cover; }
+
+/* En móvil las flechas van encima de la foto para no comerle ancho */
+@media (max-width: 767px) {
+  .about-gallery-carousel { gap: 0; }
+  .about-gallery-viewport { width: 100%; }
+  .about-gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; flex: 0 0 40px; background: rgba(255,255,255,.92); }
+  .about-gallery-prev { left: 6px; }
+  .about-gallery-next { right: 6px; }
+}

@@ -110,7 +110,7 @@
                         <div class="section-tittle text-center">
                             <span class="section-kicker">Nuestro trabajo</span>
                             <h2>Álbum de fotos</h2>
-                            <p>Un recorrido visual por nuestras actividades, equipo y trabajo en campo.</p>
+                            <p>Un recorrido visual por la biodiversidad de los ecosistemas donde trabajamos.</p>
                         </div>
                     </div>
                 </div>
@@ -118,26 +118,17 @@
                     <button type="button" class="about-gallery-nav about-gallery-prev" aria-label="Foto anterior"><i class="ti-angle-left" aria-hidden="true"></i></button>
                     <div class="about-gallery-viewport" role="group" tabindex="0" aria-roledescription="carrusel">
                         <div class="about-gallery-track">
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F01.webp" alt="Actividad de OWN Consultoría en campo 1" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F02.webp" alt="Actividad de OWN Consultoría en campo 2" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F03.webp" alt="Actividad de OWN Consultoría en campo 3" loading="lazy" decoding="async" width="1280" height="720"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F04.webp" alt="Actividad de OWN Consultoría en campo 4" loading="lazy" decoding="async" width="1280" height="720"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F05.webp" alt="Actividad de OWN Consultoría en campo 5" loading="lazy" decoding="async" width="1280" height="720"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F06.webp" alt="Actividad de OWN Consultoría en campo 6" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F07.webp" alt="Actividad de OWN Consultoría en campo 7" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F08.webp" alt="Actividad de OWN Consultoría en campo 8" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F09.webp" alt="Actividad de OWN Consultoría en campo 9" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F10.webp" alt="Actividad de OWN Consultoría en campo 10" loading="lazy" decoding="async" width="1280" height="1707"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F11.webp" alt="Actividad de OWN Consultoría en campo 11" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F12.webp" alt="Actividad de OWN Consultoría en campo 12" loading="lazy" decoding="async" width="1280" height="1707"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F13.webp" alt="Actividad de OWN Consultoría en campo 13" loading="lazy" decoding="async" width="1280" height="1707"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F14.webp" alt="Actividad de OWN Consultoría en campo 14" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F15.webp" alt="Actividad de OWN Consultoría en campo 15" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F16.webp" alt="Actividad de OWN Consultoría en campo 16" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F17.webp" alt="Actividad de OWN Consultoría en campo 17" loading="lazy" decoding="async" width="960" height="1280"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F18.webp" alt="Actividad de OWN Consultoría en campo 18" loading="lazy" decoding="async" width="1280" height="960"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F19.webp" alt="Actividad de OWN Consultoría en campo 19" loading="lazy" decoding="async" width="1280" height="720"></figure>
-                            <figure class="about-gallery-slide"><img src="images/fotos23/23F20.webp" alt="Actividad de OWN Consultoría en campo 20" loading="lazy" decoding="async" width="1280" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F01.jpg" alt="Taruca entre pastizales dorados en la puna" title="Taruca en su hábitat" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F02.jpg" alt="Cactus con flores rojas en una quebrada andina" title="Cactus en flor" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F03.jpg" alt="Cojines de musgo andino entre rocas" title="Vegetación de altura" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F04.jpg" alt="Ave rapaz observando desde un risco" title="Ave rapaz en el risco" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F05.jpg" alt="Flores azules y amarillas de la estepa andina" title="Flores silvestres" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F06.jpg" alt="Vizcacha entre rocas al sol" title="Vizcacha" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F07.jpg" alt="Loros posados sobre un cactus columnar" title="Loros en el cactus" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F08.jpg" alt="Flores rojas silvestres sobre una roca" title="Flores sobre roca" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F09.jpg" alt="Ave andina de pecho amarillo posada en una roca" title="Ave andina" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F10.jpg" alt="Lagartija sobre arena y piedra" title="Lagartija" loading="lazy" decoding="async" width="720" height="960"></figure>
+                            <figure class="about-gallery-slide"><img src="images/fotos23/23F11.jpg" alt="Ave posada sobre un cactus en flor" title="Ave entre flores de cactus" loading="lazy" decoding="async" width="720" height="960"></figure>
                         </div>
                     </div>
                     <button type="button" class="about-gallery-nav about-gallery-next" aria-label="Foto siguiente"><i class="ti-angle-right" aria-hidden="true"></i></button>
@@ -367,6 +358,19 @@
             $carousel.on('focusout', function(e) {
                 if (this.contains(e.relatedTarget)) return;
                 startAutoplay();
+
+            // Precarga las fotos: con loading="lazy" y el track desplazado, el navegador
+            // las pide recién al entrar en pantalla y se ve un parpadeo al avanzar.
+            (function () {
+                var precargar = function () {
+                    $slides.each(function () {
+                        var img = new Image();
+                        img.src = this.currentSrc || this.src;
+                    });
+                };
+                if (window.requestIdleCallback) { window.requestIdleCallback(precargar, { timeout: 2500 }); }
+                else { window.setTimeout(precargar, 1200); }
+            }());
             });
             if (motionQuery) {
                 var onMotionChange = function(e) {
@@ -381,6 +385,22 @@
             update();
             startAutoplay();
 
+
+            // El CTA flotante tapaba las fotos: se oculta mientras la galería está en pantalla.
+            (function () {
+                var galeria = document.querySelector('.about-gallery');
+                var cta = document.querySelector('.ir-arriba');
+                if (!galeria || !cta) { return; }
+                var ajustarCta = function () {
+                    var r = galeria.getBoundingClientRect();
+                    var enPantalla = r.top < window.innerHeight && r.bottom > 0;
+                    cta.style.visibility = enPantalla ? 'hidden' : '';
+                };
+                window.addEventListener('scroll', ajustarCta, { passive: true });
+                window.addEventListener('resize', ajustarCta);
+                window.addEventListener('load', ajustarCta);
+                ajustarCta();
+            }());
             $('.ir-arriba').click(function() { $('body, html').animate({ scrollTop: 0 }, 300); });
             $(window).scroll(function() {
                 if ($(this).scrollTop() > 0) { $('.ir-arriba').slideDown(300); }
