@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /data/
+Disallow: /includes/
+Disallow: /contact_process.php
+Disallow: /contact_track.php
+
+Sitemap: https://www.ownconsultoria.com/sitemap.xml

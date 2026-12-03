@@ -1,18 +1,65 @@
-
 # php -- BEGIN cPanel-generated handler, do not edit
 # This domain inherits the “PHP” package.
 # php -- END cPanel-generated handler, do not edit
 
-# Archivos que no forman parte del sitio publico
-<FilesMatch "^(email\.php|error_log|readme\.txt)$">
+Options -Indexes
+DirectoryIndex index.php index.html
+
+# --- Archivos y carpetas que no son parte del sitio público ---
+# El repositorio git no debe ser accesible por HTTP
+RedirectMatch 404 /\.git
+
+<FilesMatch "^(error_log|readme\.txt|composer\.(json|lock)|package(-lock)?\.json|_gs.*\.cmd)$">
     Require all denied
 </FilesMatch>
-<FilesMatch "^(about|contact|services|blog|single-blog|elements|main)\.html$">
-    Require all denied
-</FilesMatch>
-<FilesMatch "^folleto_old.+\.pdf$">
+<FilesMatch "\.(md|log|ini|bak|old|sql|sh|ps1|cmd|map)$">
     Require all denied
 </FilesMatch>
 
-# Tipos MIME
+# --- Errores ---
+ErrorDocument 404 /404.php
+
+# --- Tipos MIME ---
 AddType application/manifest+json .webmanifest
+AddType image/webp .webp
+AddType image/svg+xml .svg
+AddType font/woff2 .woff2
+
+# --- Cabeceras de seguridad ---
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# --- Compresión ---
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+    AddOutputFilterByType DEFLATE text/javascript application/javascript application/json
+    AddOutputFilterByType DEFLATE image/svg+xml application/manifest+json
+</IfModule>
+
+# --- Caché de estáticos ---
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/webp            "access plus 6 months"
+    ExpiresByType image/jpeg            "access plus 6 months"
+    ExpiresByType image/png             "access plus 6 months"
+    ExpiresByType image/svg+xml         "access plus 6 months"
+    ExpiresByType image/x-icon          "access plus 6 months"
+    ExpiresByType font/woff2            "access plus 6 months"
+    ExpiresByType application/font-woff "access plus 6 months"
+    ExpiresByType text/css              "access plus 7 days"
+    ExpiresByType application/javascript "access plus 7 days"
+    ExpiresByType text/javascript       "access plus 7 days"
+</IfModule>
+
+# --- HTTPS y dominio canónico ---
+# Descomentar DESPUÉS de confirmar que el certificado SSL funciona en el dominio.
+# Un 301 se cachea en el navegador: si el SSL no está listo, el sitio queda inaccesible.
+#<IfModule mod_rewrite.c>
+#    RewriteEngine On
+#    RewriteCond %{HTTPS} !=on
+#    RewriteRule ^ https://www.ownconsultoria.com%{REQUEST_URI} [L,R=301]
+#</IfModule>
