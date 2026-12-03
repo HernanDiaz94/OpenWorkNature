@@ -1,0 +1,18 @@
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# This domain inherits the “PHP” package.
+# php -- END cPanel-generated handler, do not edit
+
+# Archivos que no forman parte del sitio publico
+<FilesMatch "^(email\.php|error_log|readme\.txt)$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "^(about|contact|services|blog|single-blog|elements|main)\.html$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "^folleto_old.+\.pdf$">
+    Require all denied
+</FilesMatch>
+
+# Tipos MIME
+AddType application/manifest+json .webmanifest
