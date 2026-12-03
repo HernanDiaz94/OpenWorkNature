@@ -1,85 +1,95 @@
-$(document).ready(function(){
-    
-    (function($) {
-        "use strict";
+(function ($) {
+    'use strict';
 
-    
-    jQuery.validator.addMethod('answercheck', function (value, element) {
-        return this.optional(element) || /^\bcat\b$/.test(value)
-    }, "type the correct answer -_-");
+    var texts = {
+        name: {
+            required: 'Ingresa tu nombre.',
+            minlength: 'El nombre debe tener al menos 2 caracteres.'
+        },
+        subject: {
+            required: 'Ingresa un asunto.',
+            minlength: 'El asunto debe tener al menos 4 caracteres.'
+        },
+        email: {
+            required: 'Ingresa tu correo electronico.',
+            email: 'Ingresa un correo electronico valido.'
+        },
+        message: {
+            required: 'Escribi tu mensaje.',
+            minlength: 'El mensaje debe tener al menos 20 caracteres.'
+        }
+    };
 
-    // validate contactForm form
-    $(function() {
-        $('#contactForm').validate({
+    function showAlert(ok, text) {
+        var box = document.getElementById('contactAlert');
+        if (!box) {
+            return;
+        }
+        box.className = 'alert alert-' + (ok ? 'success' : 'danger') + ' fade show mb-4';
+        box.setAttribute('role', 'alert');
+        box.textContent = text;
+        if (box.scrollIntoView) {
+            box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    }
+
+    $(function () {
+        var $form = $('#contactForm');
+        if (!$form.length || !$.fn.validate) {
+            return;
+        }
+
+        var $btn = $('#contactSubmitBtn');
+        var label = $btn.text();
+
+        $form.validate({
             rules: {
-                name: {
-                    required: true,
-                    minlength: 2
-                },
-                subject: {
-                    required: true,
-                    minlength: 4
-                },
-                number: {
-                    required: true,
-                    minlength: 5
-                },
-                email: {
-                    required: true,
-                    email: true
-                },
-                message: {
-                    required: true,
-                    minlength: 20
-                }
+                name: { required: true, minlength: 2 },
+                subject: { required: true, minlength: 4 },
+                email: { required: true, email: true },
+                message: { required: true, minlength: 20 }
             },
-            messages: {
-                name: {
-                    required: "come on, you have a name, don't you?",
-                    minlength: "your name must consist of at least 2 characters"
-                },
-                subject: {
-                    required: "come on, you have a subject, don't you?",
-                    minlength: "your subject must consist of at least 4 characters"
-                },
-                number: {
-                    required: "come on, you have a number, don't you?",
-                    minlength: "your Number must consist of at least 5 characters"
-                },
-                email: {
-                    required: "no email, no message"
-                },
-                message: {
-                    required: "um...yea, you have to write something to send this form.",
-                    minlength: "thats all? really?"
-                }
-            },
-            submitHandler: function(form) {
-                $(form).ajaxSubmit({
-                    type:"POST",
-                    data: $(form).serialize(),
-                    url:"contact_process.php",
-                    success: function() {
-                        $('#contactForm :input').attr('disabled', 'disabled');
-                        $('#contactForm').fadeTo( "slow", 1, function() {
-                            $(this).find(':input').attr('disabled', 'disabled');
-                            $(this).find('label').css('cursor','default');
-                            $('#success').fadeIn()
-                            $('.modal').modal('hide');
-		                	$('#success').modal('show');
-                        })
+            messages: texts,
+            submitHandler: function (form) {
+                var $f = $(form);
+
+                $btn.prop('disabled', true).text('Enviando...');
+                showAlert(true, '');
+                $('#contactAlert').removeClass('alert-success alert-danger fade show').empty();
+
+                $.ajax({
+                    url: 'contact_process.php',
+                    type: 'POST',
+                    dataType: 'json',
+                    data: $f.serialize(),
+                    headers: {
+                        'X-Requested-With': 'XMLHttpRequest',
+                        'Accept': 'application/json'
                     },
-                    error: function() {
-                        $('#contactForm').fadeTo( "slow", 1, function() {
-                            $('#error').fadeIn()
-                            $('.modal').modal('hide');
-		                	$('#error').modal('show');
-                        })
+                    success: function (res) {
+                        if (res && res.ok) {
+                            showAlert(true, res.message);
+                            form.reset();
+                            var token = $f.find('input[name="csrf_token"]');
+                            if (token.length && res.csrf) {
+                                token.val(res.csrf);
+                            }
+                        } else {
+                            showAlert(false, (res && res.message) ? res.message : 'No pudimos enviar el mensaje.');
+                        }
+                    },
+                    error: function (xhr) {
+                        var msg = 'No pudimos enviar el mensaje. Intenta nuevamente en unos minutos.';
+                        if (xhr && xhr.responseJSON && xhr.responseJSON.message) {
+                            msg = xhr.responseJSON.message;
+                        }
+                        showAlert(false, msg);
+                    },
+                    complete: function () {
+                        $btn.prop('disabled', false).text(label);
                     }
-                })
+                });
             }
-        })
-    })
-        
- })(jQuery)
-})
+        });
+    });
+})(jQuery);

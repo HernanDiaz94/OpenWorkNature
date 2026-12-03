@@ -103,7 +103,8 @@ if (isset($_GET['c'], $_GET['m'])) {
 					  </button>
 					</div>
 					<?php endif; ?>
-					<form class="form-contact contact_form" id="contactForm" action="contact_process.php" method="post" novalidate>
+					<div id="contactAlert" class="mb-4" role="status" aria-live="polite"></div>
+<form class="form-contact contact_form" id="contactForm" action="contact_process.php" method="post" novalidate>
 						<input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars($_SESSION['contact_csrf_token'], ENT_QUOTES, 'UTF-8'); ?>">
 						<div style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
 							<label for="own_hp">No completar</label>
@@ -208,11 +209,8 @@ if (isset($_GET['c'], $_GET['m'])) {
 
         <!-- contact js -->
         <script src="./assets/js/contact.js"></script>
-        <script src="./assets/js/jquery.form.js"></script>
-        <script src="./assets/js/jquery.validate.min.js"></script>
-        <script src="./assets/js/mail-script.js"></script>
-        <script src="./assets/js/jquery.ajaxchimp.min.js"></script>
-        
+               <script src="./assets/js/jquery.validate.min.js"></script>
+                      
 		<!-- Jquery Plugins, main Jquery -->	
         <script src="./assets/js/plugins.js"></script>
         <script src="./assets/js/main.js?v=<?= filemtime(__DIR__ . '/assets/js/main.js') ?>"></script>

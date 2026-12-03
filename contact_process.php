@@ -1,32 +1,72 @@
 <?php
 session_start();
 
-function redirect_with_message($message, $type = 'danger') {
+require_once __DIR__ . '/includes/request_guard.php';
+
+// mbstring no siempre esta activo en el hosting. Si falta, se usan
+// equivalentes con PCRE para no morir con un fatal antes de enviar.
+if (!function_exists('mb_check_encoding')) {
+    function mb_check_encoding(string $text, string $encoding = 'UTF-8'): bool
+    {
+        return $encoding === 'UTF-8' ? preg_match('//u', $text) === 1 : true;
+    }
+}
+if (!function_exists('mb_strlen')) {
+    function mb_strlen(string $text, string $encoding = 'UTF-8'): int
+    {
+        $count = preg_match_all('/./us', $text);
+        return $count === false ? strlen($text) : $count;
+    }
+}
+
+/**
+ * Respuesta unificada. El AJAX (contact.js) pide JSON y comprueba ok;
+ * sin JS se mantiene la redireccion clasica con el mensaje en la URL.
+ */
+function own_respond(bool $isAjax, bool $ok, string $message, string $type = 'danger', int $status = 0, array $extra = []): void
+{
+    if ($isAjax) {
+        if ($status === 0) {
+            $status = $ok ? 200 : 422;
+        }
+        http_response_code($status);
+        header('Content-Type: application/json; charset=utf-8');
+        header('Cache-Control: no-store');
+        echo json_encode(array_merge(['ok' => $ok, 'message' => $message], $extra), JSON_UNESCAPED_UNICODE);
+        exit;
+    }
     $safeType = in_array($type, ['success', 'danger', 'warning', 'info'], true) ? $type : 'danger';
     header('Location: contact.php?m=' . rawurlencode(base64_encode($message)) . '&c=' . rawurlencode(base64_encode($safeType)));
     exit;
 }
 
-require_once __DIR__ . '/includes/request_guard.php';
+function own_new_token(): string
+{
+    $_SESSION['contact_csrf_token'] = bin2hex(random_bytes(32));
+    return (string) $_SESSION['contact_csrf_token'];
+}
+
+$isAjax = strtolower((string) ($_SERVER['HTTP_X_REQUESTED_WITH'] ?? '')) === 'xmlhttprequest'
+    || strpos(strtolower((string) ($_SERVER['HTTP_ACCEPT'] ?? '')), 'application/json') !== false;
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    redirect_with_message('Solicitud inválida.', 'danger');
+    own_respond($isAjax, false, 'Solicitud invalida.', 'danger', 405);
 }
 
 $postedToken = isset($_POST['csrf_token']) ? (string) $_POST['csrf_token'] : '';
 $sessionToken = isset($_SESSION['contact_csrf_token']) ? (string) $_SESSION['contact_csrf_token'] : '';
 if ($postedToken === '' || $sessionToken === '' || !hash_equals($sessionToken, $postedToken)) {
-    redirect_with_message('No se pudo validar el formulario. Por favor, recargá la página e intentá nuevamente.', 'danger');
+    own_respond($isAjax, false, 'La sesion expiro. Recarga la pagina e intenta nuevamente.', 'danger', 419);
 }
 
 $honeypot = trim((string) ($_POST['own_hp'] ?? ''));
 if ($honeypot !== '') {
-    unset($_SESSION['contact_csrf_token']);
-    redirect_with_message('Muchas gracias por contactarse con OWN. A la brevedad nos pondremos en contacto con usted. Saludos.', 'success');
+    // Bot: se responde exito para no darle senales, sin enviar nada.
+    own_respond($isAjax, true, 'Muchas gracias por contactarte con OWN. A la brevedad nos pondremos en contacto.', 'success', 200, ['csrf' => own_new_token()]);
 }
 
 if (own_rate_limited('contact', 5, 3600)) {
-    redirect_with_message('Recibimos varios envíos en poco tiempo. Por favor, espere unos minutos e intente nuevamente.', 'warning');
+    own_respond($isAjax, false, 'Recibimos varios envios en poco tiempo. Espera unos minutos e intenta nuevamente.', 'warning', 429);
 }
 
 $name = trim((string) ($_POST['name'] ?? ''));
@@ -39,38 +79,57 @@ $email = str_replace(["\r", "\n"], '', $email);
 $subject = str_replace(["\r", "\n"], ' ', $subject);
 
 if ($name === '' || $email === '' || $subject === '' || $message === '') {
-    redirect_with_message('Por favor, completá todos los campos del formulario.', 'danger');
+    own_respond($isAjax, false, 'Completa todos los campos del formulario.', 'danger', 422);
 }
-
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    redirect_with_message('El correo electrónico ingresado no es válido.', 'danger');
+    own_respond($isAjax, false, 'El correo electronico ingresado no es valido.', 'danger', 422);
 }
-
+if (!mb_check_encoding($name . $email . $subject . $message, 'UTF-8')) {
+    own_respond($isAjax, false, 'El texto contiene caracteres no validos.', 'danger', 422);
+}
 if (mb_strlen($name) > 100 || mb_strlen($email) > 254 || mb_strlen($subject) > 150 || mb_strlen($message) > 5000) {
-    redirect_with_message('Uno o más campos superan el tamaño permitido.', 'danger');
+    own_respond($isAjax, false, 'Uno o mas campos superan el tamano permitido.', 'danger', 422);
 }
 
-$to = 'gonzalo.morales@openwork-nature.com';
-$mailSubject = 'Contacto web OWN: ' . $subject;
-
-$body = "<b>Mensaje de:</b> " . htmlspecialchars($name, ENT_QUOTES, 'UTF-8') . "<br/>"
-    . "<b>Email:</b> " . htmlspecialchars($email, ENT_QUOTES, 'UTF-8') . "<br/>"
-    . "<b>Asunto:</b> " . htmlspecialchars($subject, ENT_QUOTES, 'UTF-8') . "<br/><br/>"
-    . "<b>Mensaje:</b><br/>" . nl2br(htmlspecialchars($message, ENT_QUOTES, 'UTF-8'));
-
-$headers = [];
-$headers[] = 'MIME-Version: 1.0';
-$headers[] = 'Content-type: text/html; charset=UTF-8';
-$headers[] = 'From: OWN Web <no-reply@ownconsultoria.com>';
-$headers[] = 'Reply-To: ' . $email;
-$headers[] = 'X-Mailer: PHP/' . phpversion();
-
-$success = @mail($to, '=?UTF-8?B?' . base64_encode($mailSubject) . '?=', $body, implode("\r\n", $headers));
-
-unset($_SESSION['contact_csrf_token']);
-
-if (!$success) {
-    redirect_with_message('Ocurrió un error al enviar el mensaje. Por favor, intentelo nuevamente. Gracias y disculpe las molestias.', 'danger');
+$configPath = __DIR__ . '/includes/mail_config.php';
+$config = is_file($configPath) ? include $configPath : [];
+if (!is_array($config) || empty($config['to'])) {
+    error_log('OWN contact: falta includes/mail_config.php o la clave to');
+    own_respond($isAjax, false, 'El formulario no esta configurado. Escribinos a info@openwork-nature.com.', 'danger', 500);
 }
 
-redirect_with_message('Muchas gracias por contactarse con OWN. A la brevedad nos pondremos en contacto con usted. Saludos.', 'success');
+require_once __DIR__ . '/includes/mailer.php';
+
+require_once __DIR__ . '/includes/mail_template.php';
+
+$template = own_mail_render([
+    'name'    => $name,
+    'email'   => $email,
+    'subject' => $subject,
+    'message' => $message,
+    'ip'      => (string) ($_SERVER['REMOTE_ADDR'] ?? ''),
+    'date'    => date('d/m/Y H:i'),
+]);
+
+$result = own_smtp_send(
+    $config,
+    $config['to'],
+    $template['subject'],
+    $template['html'],
+    $email,
+    $name,
+    $template['text']
+);
+
+if (!$result['ok']) {
+    error_log('OWN contact: fallo el envio SMTP -> ' . $result['error']);
+    own_respond(
+        $isAjax,
+        false,
+        'No pudimos enviar el mensaje. Intenta nuevamente en unos minutos o escribinos a info@openwork-nature.com.',
+        'danger',
+        500
+    );
+}
+
+own_respond($isAjax, true, 'Muchas gracias por contactarte con OWN. A la brevedad nos pondremos en contacto.', 'success', 200, ['csrf' => own_new_token()]);
