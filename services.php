@@ -1,28 +1,26 @@
 <!doctype html>
-<html class="no-js" lang="zxx">
+<html class="no-js" lang="es">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <title>OWN </title>
-        <meta name="description" content="">
+        <title>Servicios | OWN Consultoría</title>
+        <meta name="description" content="Servicios de OWN Consultoría: análisis de metales, procesos químicos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <link rel="manifest" href="site.webmanifest">
 		<link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+		<link rel="apple-touch-icon" href="assets/img/icons/icon-192.png">
+		<meta name="theme-color" content="#1f3f6e">
 
 		<!-- CSS here -->
             <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-            <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
             <link rel="stylesheet" href="assets/css/flaticon.css">
             <link rel="stylesheet" href="assets/css/slicknav.css">
             <link rel="stylesheet" href="assets/css/animate.min.css">
-            <link rel="stylesheet" href="assets/css/magnific-popup.css">
             <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
             <link rel="stylesheet" href="assets/css/themify-icons.css">
-            <link rel="stylesheet" href="assets/css/slick.css">
-            <link rel="stylesheet" href="assets/css/nice-select.css">
             <link rel="stylesheet" href="assets/css/style.css">
-            <link rel="stylesheet" href="assets/css/own.css">
+            <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
             <link rel="stylesheet" href="assets/css/responsive.css">
    </head>
 
@@ -34,7 +32,7 @@
             <div class="preloader-inner position-relative">
                 <div class="preloader-circle"></div>
                 <div class="preloader-img pere-text">
-                    <img src="assets/img/logo/logo.png" alt="">
+                    <img src="assets/img/logo/Logo.png" alt="" width="534" height="291" decoding="async">
                 </div>
             </div>
         </div>
@@ -48,14 +46,14 @@
 
     <main>
         <!-- Slider Area Start-->
-		<div class=" haveAproject2 mb-5"  id="analisis" name="analisis">
+		<div class="haveAproject2 mb-5" id="servicios-hero">
             <div class="container">
-
-                <!-- Section-tittle -->
                 <div class="row d-flex justify-content-center">
                     <div class="col-lg-8">
-                        <div class="section-tittle text-center" id="analisis" name="analisis">
-							<h2>Nuestros Servicios</h2>
+                        <div class="section-tittle text-center">
+                            <span class="section-kicker">Qué hacemos</span>
+							<h1>Nuestros Servicios</h1>
+                            <p>Soluciones técnicas y ambientales adaptadas a las necesidades de cada cliente.</p>
 						</div>
                     </div>
                 </div>
@@ -73,8 +71,8 @@
                         <div class="single-generating d-flex mb-30">
                             <div class="col-md-2 d-none d-lg-block rombo1 mt-3">
                             </div>
-                            <div class="generating-cap" id="procesos" name="procesos" >
-                                <h4>Realización de análisis químicos</h4>
+                            <div class="generating-cap" id="analisis" name="analisis">
+                                <h2>Realización de análisis químicos</h2>
                                 <p> <b style="color: #2b4b80 ">Agua y efluentes líquidos:</b><br>
                                     Caracterización de efluentes de plantas industriales, cloacales | Análisis físico químicos
                                     Análisis completo de aguas de consumo según C.A.A. | Controles microbiológicos.<br>
@@ -96,8 +94,8 @@
                         <div class="single-generating d-flex mb-30">
                              <div class="col-md-2 d-none d-lg-block rombo2 mt-3">
                             </div>
-                            <div class="generating-cap"  id="insumos" name="insumos"  >
-                                <h4 >Procesos Químicos</h4>
+                            <div class="generating-cap" id="procesos" name="procesos">
+                                <h2>Procesos Químicos</h2>
                                 <p>
                                 <b style="color: #2b4b80 ">Servicios de monitoreo </b>de agua, efluentes, suelos y residuos, emisiones gaseosas y
                                 calidad de aire.<br>
@@ -116,7 +114,7 @@
                              <div class="col-md-2 d-none d-lg-block rombo3 mt-3">
                             </div>
                             <div class="generating-cap" id="capacitacion" name="capacitacion">
-                                <h4 >Capacitación y Entrenamiento</h4>
+                                <h2>Capacitación y Entrenamiento</h2>
                                 <p >
                                 <b style="color: #2b4b80 ">Descripcion:</b>
                                 Capacitación en técnicas y gestión de laboratorios y plantas de tratamiento de efluentes. 
@@ -133,8 +131,8 @@
                         <div class="single-generating d-flex mb-30">
                              <div class="col-md-2 d-none d-lg-block rombo5 mt-3">
                             </div>
-                            <div class="generating-cap" id="certificaciones" name="certificaciones">
-                                <h4>Consultoría y Soporte</h4>
+                            <div class="generating-cap" id="consultoria" name="consultoria">
+                                <h2>Consultoría y Soporte</h2>
                                 <p >
                                 Asesoramiento en protocolos de toma y preparación de muestras.
                                 Protocolos de análisis químicos. Redacción y control de procedimientos. 
@@ -154,8 +152,8 @@
                         <div class="single-generating d-flex mb-30">
                              <div class="col-md-2 d-none d-lg-block rombo6 mt-3">
                             </div>
-                            <div class="generating-cap" id="soluciones" name="soluciones">
-                                <h4>Certificaciones ISO</h4>
+                            <div class="generating-cap" id="certificaciones" name="certificaciones">
+                                <h2>Certificaciones ISO</h2>
                                 <p >
                                     Diseño e implementación de Sistemas de Gestión bajo normas
                                     ISO 9001, ISO 14001 e ISO 17025.
@@ -171,7 +169,7 @@
                              <div class="col-md-2 d-none d-lg-block rombo6 mt-3">
                             </div>
                             <div class="generating-cap" id="soluciones" name="soluciones">
-                                <h4>Soluciones Ambientales</h4>
+                                <h2>Soluciones Ambientales</h2>
                                 <p>Diagramación, diseño, puesta en marcha y operación de plantas potabilizadoras de
                                     agua y plantas de tratamiento de efluentes | Optimización de procesos biológicos.
                                     Mantenimiento integral de plantas de tratamiento | Informes y Evaluaciones de
@@ -235,19 +233,9 @@
         </div>
         <!-- Generating End -->
          <!-- have-project Start-->
-         <div class="have-project d-none d-md-block" style="
-    background-image: url(assets/img/team/have.png);
-    background-repeat: no-repeat;
-    background-size: contain;
-    /* margin-left: inherit; */
-    ">
+        <div class="have-project">
 			<?php include "proyect.php" ?>
-        </div>
-         <div class="have-project  d-md-none" style="
-    background-color:#ebebed
-    ">
-			<?php include "proyect.php" ?>
-        </div>		
+        </div>	
         <!-- have-project End -->
 
 
@@ -273,31 +261,17 @@
 	    <!-- Jquery Mobile Menu -->
         <script src="./assets/js/jquery.slicknav.min.js"></script>
 
-		<!-- Jquery Slick , Owl-Carousel Plugins -->
-        <script src="./assets/js/owl.carousel.min.js"></script>
-        <script src="./assets/js/slick.min.js"></script>
-        <!-- Date Picker -->
-        <script src="./assets/js/gijgo.min.js"></script>
 		<!-- One Page, Animated-HeadLin -->
         <script src="./assets/js/wow.min.js"></script>
 		<script src="./assets/js/animated.headline.js"></script>
-        <script src="./assets/js/jquery.magnific-popup.js"></script>
 
-		<!-- Scrollup, nice-select, sticky -->
+		<!-- Scrollup, sticky -->
         <script src="./assets/js/jquery.scrollUp.min.js"></script>
-        <script src="./assets/js/jquery.nice-select.min.js"></script>
 		<script src="./assets/js/jquery.sticky.js"></script>
-        
-        <!-- contact js -->
-        <script src="./assets/js/contact.js"></script>
-        <script src="./assets/js/jquery.form.js"></script>
-        <script src="./assets/js/jquery.validate.min.js"></script>
-        <script src="./assets/js/mail-script.js"></script>
-        <script src="./assets/js/jquery.ajaxchimp.min.js"></script>
         
 		<!-- Jquery Plugins, main Jquery -->	
         <script src="./assets/js/plugins.js"></script>
-        <script src="./assets/js/main.js"></script>
+        <script src="./assets/js/main.js?v=<?= filemtime(__DIR__ . '/assets/js/main.js') ?>"></script>
 <script>
 $(document).ready(function(){
  

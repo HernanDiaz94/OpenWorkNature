@@ -17,14 +17,28 @@
       menu.slicknav({
         prependTo: ".mobile_menu",
         closedSymbol: '+',
-        openedSymbol:'-'
+        openedSymbol:'-',
+        closeOnClick: true
       });
     };
+
+    /* Slicknav aplica un patron ARIA de menu invalido (role=menu/menuitem).
+       Se neutralizan esos roles para que el menu movil sea una lista de enlaces
+       valida; los enlaces ya tienen tabindex gestionado por el plugin. */
+    function cleanSlicknavAria() {
+      $('.slicknav_nav').removeAttr('role');
+      $('.slicknav_nav [role="menu"], .slicknav_nav [role="menuitem"]').removeAttr('role');
+    }
+    cleanSlicknavAria();
+    $(document).on('click', '.slicknav_btn, .slicknav_item', function () {
+      window.setTimeout(cleanSlicknavAria, 0);
+    });
 
 
 /* 3. MainSlider-1 */
     function mainSlider() {
       var BasicSlider = $('.slider-active');
+      if (!BasicSlider.length || !$.fn.slick) return;
       BasicSlider.on('init', function (e, slick) {
         var $firstAnimatingElements = $('.single-slider:first-child').find('[data-animation]');
         doAnimations($firstAnimatingElements);
@@ -136,7 +150,7 @@
 
 /* 5. Gallery Active */
     var client_list = $('.completed-active');
-    if(client_list.length){
+    if(client_list.length && $.fn.owlCarousel){
       client_list.owlCarousel({
         slidesToShow: 2,
         slidesToScroll: 1,
@@ -169,7 +183,7 @@
 
 /* 6. Nice Selectorp  */
   var nice_Select = $('select');
-    if(nice_Select.length){
+    if(nice_Select.length && $.fn.niceSelect){
       nice_Select.niceSelect();
     }
 
@@ -203,6 +217,7 @@
       animationInSpeed: 200, // Animation in speed (ms)
       animationOutSpeed: 200, // Animation out speed (ms)
       scrollText: '<i class="ti-arrow-up"></i>', // Text for element
+      scrollTitle: 'Volver arriba', // Accessible name for the button
       activeOverlay: false, // Set CSS color to display scrollUp active point, e.g '#00FFFF'
     });
 
@@ -220,14 +235,17 @@
     
 // 11. ---- Mailchimp js --------//  
     function mailChimp() {
-      $('#mc_embed_signup').find('form').ajaxChimp();
+      var $form = $('#mc_embed_signup').find('form');
+      if ($form.length && $.fn.ajaxChimp) {
+        $form.ajaxChimp();
+      }
     }
     mailChimp();
 
 
 // 12 Pop Up Img
     var popUp = $('.single_gallery_part, .img-pop-up');
-      if(popUp.length){
+      if(popUp.length && $.fn.magnificPopup){
         popUp.magnificPopup({
           type: 'image',
           gallery:{

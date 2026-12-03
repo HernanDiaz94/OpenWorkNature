@@ -1,17 +1,17 @@
-	<a href="folleto.pdf" target="_blank"><span class="ir-arriba icon-arrow-up2">
-	<i class="ti-arrow-down"></i> Descargar Folleto</span></a>
+	<a href="folleto.pdf" target="_blank" rel="noopener noreferrer" class="ir-arriba" aria-label="Descargar folleto">
+		<i class="ti-arrow-down"></i> Descargar Folleto
+	</a>
 
- <!-- Header Start -->
-       <div class="header-area header-transparrent " style="position: static !important">
+	<!-- Header Start -->
+	<div class="header-area header-transparrent">
             <div class="main-header header-sticky">
                 <div class="container">
                     <div class="row align-items-center">
                         <!-- Logo -->
-                        <div class="col-xl-2 col-lg-2 col-md-1">
+                        <div class="col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6">
                             <div class="logo">
 								<a href="index.php">
-									<img src="assets/img/logo/Logo.png" alt="" class="img-responsive d-none d-md-block" width="99%">
-									<img src="assets/img/logo/Logo.png" alt="" width="60%" class="img-responsive  d-md-none d-sm-block">
+									<img src="assets/img/logo/Logo.png" alt="OWN Consultoría" class="img-responsive" width="534" height="291" decoding="async">
 								</a>
                             </div>
                         </div>
@@ -24,25 +24,25 @@
                                         <li><a href="about.php">Nosotros</a></li>
                                         <li><a href="#">Servicios</a>
 											<ul class="submenu">
-                                                <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="uno" href="services.php#analisis">Análisis de Metales</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="dos" href="services.php#procesos">Procesos Químicos</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#f5a63e"><a  class="tres" href="services.php#insumos">Capacitación y Entrenamiento</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#183a66"><a  class="cinco" href="services.php#consultoria">Consultoría y Soporte</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#8eaad4"><a  class="seis" href="services.php#certificaciones">Certificaciones ISO</a></li>
-                                                <li style="margin-left: 0px;backgound-color:#8eaad4"><a  class="siete" href="services.php#soluciones">Soluciones Ambientales</a></li>
+                                                <li><a href="services.php#analisis">Análisis de Metales</a></li>
+                                                <li><a href="services.php#procesos">Procesos Químicos</a></li>
+                                                <li><a href="services.php#capacitacion">Capacitación y Entrenamiento</a></li>
+                                                <li><a href="services.php#consultoria">Consultoría y Soporte</a></li>
+                                                <li><a href="services.php#certificaciones">Certificaciones ISO</a></li>
+                                                <li><a href="services.php#soluciones">Soluciones Ambientales</a></li>
                                               
                                             </ul>
 										</li>
                                         <!--<li><a href="#">Clientes</a></li>-->
                                         <li><a href="contact.php">Solicitar Presupuesto</a></li>
                                         <li>
-                                            <a href="https://www.linkedin.com/company/open-work-nature/" target="_blank" title="Linkedin">
+                                            <a href="https://www.linkedin.com/company/open-work-nature/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
                                                  <!-- <span ><i class="ti-linkedin"></i></span> icono viejo -->
-                                                 <span class="iconify" data-icon="logos:linkedin-icon" data-width="32" data-height="32"></span>
+                                                 <span class="iconify" data-icon="logos:linkedin-icon" data-width="32" data-height="32" aria-hidden="true"></span>
                                             </a></li>
                                         <li>
-                                            <a href="https://g.page/ownconsultoriacatamarca/" target="_blank" title="Google My Business">
-                                                <span class="iconify" data-icon="simple-icons:googlemybusiness"  style="color: #0a66c2;" data-width="32" data-height="32"></span>
+                                            <a href="https://g.page/ownconsultoriacatamarca/" target="_blank" rel="noopener noreferrer" title="Google My Business" aria-label="Google My Business">
+                                                <span class="iconify" data-icon="simple-icons:googlemybusiness"  style="color: #0a66c2;" data-width="32" data-height="32" aria-hidden="true"></span>
                                             </a>
                                         </li>
                                         <!-- link google my businnes https://g.page/ownconsultoriacatamarca/ -->
@@ -56,26 +56,12 @@
                             </div>
                         </div>
                         <!-- Mobile Menu -->
-                        <div class="col-12">
-                            <div class="mobile_menu d-block d-lg-none"></div>
+                        <div class="col-12 d-lg-none">
+                            <div class="mobile_menu"></div>
                         </div>
                     </div>
                 </div>
             </div>
        </div>
         <!-- Header End -->
-		<style>
-.ir-arriba {
-	display:none;
-	padding:10px;
-	background:#2f5596;
-	font-size:12px;
-	color:#fff;
-	cursor:pointer;
-	position: fixed;
-	bottom:100px;
-	right:31px;
-    line-height: 48px;
-	    z-index: 2147483647;
-}
-</style>
+
