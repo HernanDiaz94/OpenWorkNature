@@ -12,6 +12,10 @@ RedirectMatch 404 /\.git
 <FilesMatch "^(error_log|readme\.txt|composer\.(json|lock)|package(-lock)?\.json|_gs.*\.cmd)$">
     Require all denied
 </FilesMatch>
+# Fragmentos que solo se usan via include, no son paginas
+<FilesMatch "^(menu|footer|proyect)\.php$">
+    Require all denied
+</FilesMatch>
 <FilesMatch "\.(md|log|ini|bak|old|sql|sh|ps1|cmd|map)$">
     Require all denied
 </FilesMatch>
