@@ -1,3 +1,5 @@
 error_log
 Thumbs.db
 data/ratelimit/
+.tmp/
+includes/mail_config.php

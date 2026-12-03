@@ -60,10 +60,12 @@ AddType font/woff2 .woff2
 </IfModule>
 
 # --- HTTPS y dominio canónico ---
-# Descomentar DESPUÉS de confirmar que el certificado SSL funciona en el dominio.
-# Un 301 se cachea en el navegador: si el SSL no está listo, el sitio queda inaccesible.
-#<IfModule mod_rewrite.c>
-#    RewriteEngine On
-#    RewriteCond %{HTTPS} !=on
-#    RewriteRule ^ https://www.ownconsultoria.com%{REQUEST_URI} [L,R=301]
-#</IfModule>
+# SSL verificado en ownconsultoria.com y www (HTTP 200 en ambos).
+# Unifica todo en https://www para no indexar dos versiones.
+<IfModule mod_rewrite.c>
+ RewriteEngine On
+ RewriteCond %{HTTPS} !=on [OR]
+ RewriteCond %{HTTP_HOST} !^www\. [NC]
+ RewriteCond %{REQUEST_URI} !^/\.well-known/
+ RewriteRule ^ https://www.ownconsultoria.com%{REQUEST_URI} [L,R=301]
+</IfModule>
