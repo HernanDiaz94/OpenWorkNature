@@ -36,6 +36,101 @@
             <link rel="stylesheet" href="assets/css/style.css">
             <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
             <link rel="stylesheet" href="assets/css/responsive.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://www.ownconsultoria.com/certificaciones-iso.php#servicio",
+          "name": "Certificaciones ISO",
+          "description": "Diseño e implementación de sistemas de gestión ISO 9001, ISO 14001 e ISO 17025, auditorías internas y soporte para acreditación de laboratorios.",
+          "serviceType": "Certificaciones ISO",
+          "url": "https://www.ownconsultoria.com/certificaciones-iso.php",
+          "provider": {
+            "@type": "ProfessionalService",
+            "@id": "https://www.ownconsultoria.com/#organizacion",
+            "name": "OWN Consultoría",
+            "url": "https://www.ownconsultoria.com/",
+            "telephone": "+54 9 3834 543727",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Catamarca",
+              "addressLocality": "Catamarca",
+              "postalCode": "4700",
+              "addressCountry": "AR"
+            }
+          },
+          "areaServed": [
+            {
+              "@type": "AdministrativeArea",
+              "name": "Catamarca"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Noroeste Argentino"
+            }
+          ],
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://www.ownconsultoria.com/contacto.php"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://www.ownconsultoria.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Servicios",
+              "item": "https://www.ownconsultoria.com/servicios.php"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Certificaciones ISO",
+              "item": "https://www.ownconsultoria.com/certificaciones-iso.php"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué norma me conviene?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ISO 9001 si el foco es la calidad, ISO 14001 si es el desempeño ambiental, ISO 17025 si lo que se busca es acreditar ensayos de laboratorio. Muchas organizaciones terminan integrando dos o tres."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuánto lleva implementar un sistema?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Depende del tamaño y la madurez de la organización. Se acuerda un cronograma por etapas luego del diagnóstico."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Hacen auditorías internas solamente?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, también podemos hacer únicamente auditorías internas si el sistema ya está implementado."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
    </head>
    <body>
     
@@ -59,6 +154,13 @@
             <div class="container">
                 <div class="row d-flex justify-content-center">
                     <div class="col-lg-8">
+                        <nav aria-label="Ruta de navegación" style="font-size:14px;margin-bottom:14px;">
+                            <a href="index.php" style="color:#1f3f6e;">Inicio</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <a href="servicios.php" style="color:#1f3f6e;">Servicios</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <span style="color:#e9802d;font-weight:600;">Certificaciones ISO</span>
+                        </nav>
                         <div class="section-tittle text-center">
                             <span class="section-kicker">Servicios</span>
                             <h1>Certificaciones ISO</h1>

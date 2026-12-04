@@ -27,8 +27,6 @@
     <link rel="apple-touch-icon" href="assets/img/icons/icon-192.png">
     <meta name="theme-color" content="#1f3f6e">
     <link rel="preload" as="image" href="assets/img/hero/slider21.webp" fetchpriority="high">
-
-    <script src="https://code.iconify.design/2/2.0.4/iconify.min.js" defer></script> <!-- para icono de google my business y linkedin -->
     <!-- CSS here -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/flaticon.css">

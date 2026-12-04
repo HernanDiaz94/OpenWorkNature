@@ -132,8 +132,7 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
   width: 100%;
   box-sizing: border-box;
 }
-.slicknav_nav a .iconify,
-.slicknav_nav a svg.iconify { width: 24px !important; height: 24px !important; flex: 0 0 24px; }
+.slicknav_nav a i.fab { width: 24px; flex: 0 0 24px; text-align: center; font-size: 22px !important; }
 .slicknav_nav a:hover,
 .slicknav_nav .slicknav_row:hover { background: var(--own-surface-alt); color: var(--own-primary) !important; border-radius: 10px; }
 .slicknav_nav .slicknav_row { padding: 0 !important; }

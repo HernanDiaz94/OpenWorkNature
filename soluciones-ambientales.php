@@ -36,6 +36,101 @@
             <link rel="stylesheet" href="assets/css/style.css">
             <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
             <link rel="stylesheet" href="assets/css/responsive.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://www.ownconsultoria.com/soluciones-ambientales.php#servicio",
+          "name": "Soluciones ambientales",
+          "description": "Plantas potabilizadoras y de efluentes, estudios de impacto ambiental, gestión de residuos, pasivos ambientales y certificados de aptitud ambiental.",
+          "serviceType": "Soluciones ambientales",
+          "url": "https://www.ownconsultoria.com/soluciones-ambientales.php",
+          "provider": {
+            "@type": "ProfessionalService",
+            "@id": "https://www.ownconsultoria.com/#organizacion",
+            "name": "OWN Consultoría",
+            "url": "https://www.ownconsultoria.com/",
+            "telephone": "+54 9 3834 543727",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Catamarca",
+              "addressLocality": "Catamarca",
+              "postalCode": "4700",
+              "addressCountry": "AR"
+            }
+          },
+          "areaServed": [
+            {
+              "@type": "AdministrativeArea",
+              "name": "Catamarca"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Noroeste Argentino"
+            }
+          ],
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://www.ownconsultoria.com/contacto.php"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://www.ownconsultoria.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Servicios",
+              "item": "https://www.ownconsultoria.com/servicios.php"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Soluciones ambientales",
+              "item": "https://www.ownconsultoria.com/soluciones-ambientales.php"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Se encargan de la operación de la planta?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, además del diseño y la puesta en marcha podemos hacernos cargo de la operación y el mantenimiento integral."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué es el certificado de aptitud ambiental?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Es la habilitación ambiental que exige la autoridad provincial para poner en marcha o regularizar un establecimiento. Nos ocupamos de la gestión completa."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Realizan remediación de sitios?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, desde la caracterización y el análisis de riesgo hasta la propuesta de remediación."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
    </head>
    <body>
     
@@ -59,6 +154,13 @@
             <div class="container">
                 <div class="row d-flex justify-content-center">
                     <div class="col-lg-8">
+                        <nav aria-label="Ruta de navegación" style="font-size:14px;margin-bottom:14px;">
+                            <a href="index.php" style="color:#1f3f6e;">Inicio</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <a href="servicios.php" style="color:#1f3f6e;">Servicios</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <span style="color:#e9802d;font-weight:600;">Soluciones ambientales</span>
+                        </nav>
                         <div class="section-tittle text-center">
                             <span class="section-kicker">Servicios</span>
                             <h1>Soluciones ambientales</h1>

@@ -36,6 +36,109 @@
             <link rel="stylesheet" href="assets/css/style.css">
             <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
             <link rel="stylesheet" href="assets/css/responsive.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://www.ownconsultoria.com/analisis-quimicos.php#servicio",
+          "name": "Análisis químicos de agua, suelos y aire",
+          "description": "Análisis químicos de agua, efluentes, suelos y emisiones gaseosas en Catamarca y el NOA. Muestreo propio, ensayos de laboratorio e informes técnicos.",
+          "serviceType": "Análisis químicos de agua, suelos y aire",
+          "url": "https://www.ownconsultoria.com/analisis-quimicos.php",
+          "provider": {
+            "@type": "ProfessionalService",
+            "@id": "https://www.ownconsultoria.com/#organizacion",
+            "name": "OWN Consultoría",
+            "url": "https://www.ownconsultoria.com/",
+            "telephone": "+54 9 3834 543727",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Catamarca",
+              "addressLocality": "Catamarca",
+              "postalCode": "4700",
+              "addressCountry": "AR"
+            }
+          },
+          "areaServed": [
+            {
+              "@type": "AdministrativeArea",
+              "name": "Catamarca"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Noroeste Argentino"
+            }
+          ],
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://www.ownconsultoria.com/contacto.php"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://www.ownconsultoria.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Servicios",
+              "item": "https://www.ownconsultoria.com/servicios.php"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Análisis químicos de agua, suelos y aire",
+              "item": "https://www.ownconsultoria.com/analisis-quimicos.php"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Pueden analizar muestras tomadas por nosotros?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí. Podemos analizar muestras provistas por el cliente, aunque cuando el muestreo lo hace OWN el informe tiene mayor respaldo técnico y trazabilidad."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Trabajan fuera de Catamarca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, cubrimos el NOA y el resto del país según el tipo de estudio y la logística requerida."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué normativa utilizan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Según el objetivo: Código Alimentario Argentino para agua de consumo, y métodos estandarizados para efluentes, suelos y emisiones gaseosas."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuánto tarda un análisis?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Depende de la matriz y de la cantidad de parámetros. Un análisis de agua puede resolverse en pocos días; una caracterización de residuos con lixiviación lleva más tiempo."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
    </head>
    <body>
     
@@ -59,6 +162,13 @@
             <div class="container">
                 <div class="row d-flex justify-content-center">
                     <div class="col-lg-8">
+                        <nav aria-label="Ruta de navegación" style="font-size:14px;margin-bottom:14px;">
+                            <a href="index.php" style="color:#1f3f6e;">Inicio</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <a href="servicios.php" style="color:#1f3f6e;">Servicios</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <span style="color:#e9802d;font-weight:600;">Análisis químicos de agua, suelos y aire</span>
+                        </nav>
                         <div class="section-tittle text-center">
                             <span class="section-kicker">Servicios</span>
                             <h1>Análisis químicos de agua, suelos y aire</h1>

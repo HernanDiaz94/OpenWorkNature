@@ -38,11 +38,11 @@
                                         <li>
                                             <a href="https://www.linkedin.com/company/open-work-nature/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
                                                  <!-- <span ><i class="ti-linkedin"></i></span> icono viejo -->
-                                                 <span class="iconify" data-icon="logos:linkedin-icon" data-width="32" data-height="32" aria-hidden="true"></span>
+                                                 <i class="fab fa-linkedin" style="font-size:26px;color:#0a66c2;" aria-hidden="true"></i>
                                             </a></li>
                                         <li>
                                             <a href="https://g.page/ownconsultoriacatamarca/" target="_blank" rel="noopener noreferrer" title="Google My Business" aria-label="Google My Business">
-                                                <span class="iconify" data-icon="simple-icons:googlemybusiness"  style="color: #0a66c2;" data-width="32" data-height="32" aria-hidden="true"></span>
+                                                <i class="fab fa-google" style="font-size:24px;color:#ea4335;" aria-hidden="true"></i>
                                             </a>
                                         </li>
                                         <!-- link google my businnes https://g.page/ownconsultoriacatamarca/ -->

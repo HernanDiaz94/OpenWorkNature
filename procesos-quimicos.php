@@ -36,6 +36,101 @@
             <link rel="stylesheet" href="assets/css/style.css">
             <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
             <link rel="stylesheet" href="assets/css/responsive.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://www.ownconsultoria.com/procesos-quimicos.php#servicio",
+          "name": "Procesos químicos y calibración",
+          "description": "Monitoreo de parámetros, calibración y verificación de equipos con patrones trazables, y optimización de técnicas analíticas en plantas y laboratorios.",
+          "serviceType": "Procesos químicos y calibración",
+          "url": "https://www.ownconsultoria.com/procesos-quimicos.php",
+          "provider": {
+            "@type": "ProfessionalService",
+            "@id": "https://www.ownconsultoria.com/#organizacion",
+            "name": "OWN Consultoría",
+            "url": "https://www.ownconsultoria.com/",
+            "telephone": "+54 9 3834 543727",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Catamarca",
+              "addressLocality": "Catamarca",
+              "postalCode": "4700",
+              "addressCountry": "AR"
+            }
+          },
+          "areaServed": [
+            {
+              "@type": "AdministrativeArea",
+              "name": "Catamarca"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Noroeste Argentino"
+            }
+          ],
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://www.ownconsultoria.com/contacto.php"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://www.ownconsultoria.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Servicios",
+              "item": "https://www.ownconsultoria.com/servicios.php"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Procesos químicos y calibración",
+              "item": "https://www.ownconsultoria.com/procesos-quimicos.php"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué diferencia hay entre calibrar y verificar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Calibrar ajusta el equipo contra un patrón de referencia; verificar comprueba que sigue dentro de tolerancia. Para auditorías y sistemas de gestión se requieren ambos."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Emiten certificados?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Se entregan registros de calibración con trazabilidad y criterios de aceptación definidos."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Pueden trabajar dentro de una planta en operación?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, planificamos las tareas con paradas mínimas y protocolos de seguridad acordados con la planta."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
    </head>
    <body>
     
@@ -59,6 +154,13 @@
             <div class="container">
                 <div class="row d-flex justify-content-center">
                     <div class="col-lg-8">
+                        <nav aria-label="Ruta de navegación" style="font-size:14px;margin-bottom:14px;">
+                            <a href="index.php" style="color:#1f3f6e;">Inicio</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <a href="servicios.php" style="color:#1f3f6e;">Servicios</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <span style="color:#e9802d;font-weight:600;">Procesos químicos y calibración</span>
+                        </nav>
                         <div class="section-tittle text-center">
                             <span class="section-kicker">Servicios</span>
                             <h1>Procesos químicos y calibración</h1>

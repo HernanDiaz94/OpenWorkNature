@@ -36,6 +36,101 @@
             <link rel="stylesheet" href="assets/css/style.css">
             <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
             <link rel="stylesheet" href="assets/css/responsive.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://www.ownconsultoria.com/consultoria-ambiental.php#servicio",
+          "name": "Consultoría y soporte técnico",
+          "description": "Protocolos de muestreo, gestión de plantas potabilizadoras y de efluentes, revisión ambiental inicial, auditorías y matriz de requisitos legales.",
+          "serviceType": "Consultoría y soporte técnico",
+          "url": "https://www.ownconsultoria.com/consultoria-ambiental.php",
+          "provider": {
+            "@type": "ProfessionalService",
+            "@id": "https://www.ownconsultoria.com/#organizacion",
+            "name": "OWN Consultoría",
+            "url": "https://www.ownconsultoria.com/",
+            "telephone": "+54 9 3834 543727",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Catamarca",
+              "addressLocality": "Catamarca",
+              "postalCode": "4700",
+              "addressCountry": "AR"
+            }
+          },
+          "areaServed": [
+            {
+              "@type": "AdministrativeArea",
+              "name": "Catamarca"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Noroeste Argentino"
+            }
+          ],
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://www.ownconsultoria.com/contacto.php"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://www.ownconsultoria.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Servicios",
+              "item": "https://www.ownconsultoria.com/servicios.php"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Consultoría y soporte técnico",
+              "item": "https://www.ownconsultoria.com/consultoria-ambiental.php"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué es una revisión ambiental inicial?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Es el punto de partida de un sistema de gestión: releva procesos, aspectos ambientales, cumplimiento legal y prácticas existentes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Nos pueden asistir durante una inspección?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, acompañamos la atención de inspecciones, la respuesta a actas y las gestiones posteriores."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Trabajan con plantas municipales?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, tanto en potabilización como en tratamiento de efluentes cloacales."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
    </head>
    <body>
     
@@ -59,6 +154,13 @@
             <div class="container">
                 <div class="row d-flex justify-content-center">
                     <div class="col-lg-8">
+                        <nav aria-label="Ruta de navegación" style="font-size:14px;margin-bottom:14px;">
+                            <a href="index.php" style="color:#1f3f6e;">Inicio</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <a href="servicios.php" style="color:#1f3f6e;">Servicios</a>
+                            <span style="color:#8a8a8a;">&rsaquo;</span>
+                            <span style="color:#e9802d;font-weight:600;">Consultoría y soporte técnico</span>
+                        </nav>
                         <div class="section-tittle text-center">
                             <span class="section-kicker">Servicios</span>
                             <h1>Consultoría y soporte técnico</h1>
