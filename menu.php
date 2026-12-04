@@ -42,7 +42,12 @@
                                             </a></li>
                                         <li>
                                             <a href="https://g.page/ownconsultoriacatamarca/" target="_blank" rel="noopener noreferrer" title="Google My Business" aria-label="Google My Business">
-                                                <i class="fab fa-google" style="font-size:24px;color:#ea4335;" aria-hidden="true"></i>
+                                                <i class="fab fa-google" style="font-size:24px;color:#0a66c2;" aria-hidden="true"></i>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.instagram.com/ownopenworknature/" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">
+                                                <i class="fab fa-instagram" style="font-size:24px;color:#0a66c2;" aria-hidden="true"></i>
                                             </a>
                                         </li>
                                         <!-- link google my businnes https://g.page/ownconsultoriacatamarca/ -->

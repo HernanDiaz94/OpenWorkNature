@@ -63,7 +63,8 @@
         "name": "Argentina"
       },
       "sameAs": [
-        "https://www.linkedin.com/company/open-work-nature/"
+        "https://www.linkedin.com/company/open-work-nature/",
+        "https://www.instagram.com/ownopenworknature/"
       ]
     }
     </script>
