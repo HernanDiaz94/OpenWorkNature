@@ -1,32 +1,6 @@
 <?php
 declare(strict_types=1);
 
-function own_is_same_origin(): bool
-{
-    $host = strtolower((string) ($_SERVER['HTTP_HOST'] ?? ''));
-    $host = preg_replace('/:\d+$/', '', $host);
-    if (!is_string($host) || $host === '') {
-        return false;
-    }
-
-    $candidates = [];
-    if (!empty($_SERVER['HTTP_ORIGIN'])) {
-        $candidates[] = (string) $_SERVER['HTTP_ORIGIN'];
-    }
-    if (!empty($_SERVER['HTTP_REFERER'])) {
-        $candidates[] = (string) $_SERVER['HTTP_REFERER'];
-    }
-
-    foreach ($candidates as $value) {
-        $parsedHost = parse_url($value, PHP_URL_HOST);
-        if (is_string($parsedHost) && strtolower($parsedHost) === $host) {
-            return true;
-        }
-    }
-
-    return false;
-}
-
 function own_rate_limited(string $bucket, int $max, int $windowSeconds): bool
 {
     $dir = dirname(__DIR__) . '/data/ratelimit';
