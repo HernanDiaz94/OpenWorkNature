@@ -1,6 +1,10 @@
 <?php
 session_start();
 
+// El hosting corre PHP en UTC; sin esto el aviso del formulario llegaba
+// con tres horas de mas (18:20 en vez de 15:20 hora de Argentina).
+date_default_timezone_set('America/Argentina/Catamarca');
+
 require_once __DIR__ . '/includes/request_guard.php';
 
 // mbstring no siempre esta activo en el hosting. Si falta, se usan
@@ -62,7 +66,10 @@ if ($postedToken === '' || $sessionToken === '' || !hash_equals($sessionToken, $
 $honeypot = trim((string) ($_POST['own_hp'] ?? ''));
 if ($honeypot !== '') {
     // Bot: se responde exito para no darle senales, sin enviar nada.
-    own_respond($isAjax, true, 'Muchas gracias por contactarte con OWN. A la brevedad nos pondremos en contacto.', 'success', 200, ['csrf' => own_new_token()]);
+    // Contador de envios confirmados: suma solo cuando el SMTP acepto el mensaje.
+own_bump_counter('contact_submissions');
+
+own_respond($isAjax, true, 'Muchas gracias por contactarte con OWN. A la brevedad nos pondremos en contacto.', 'success', 200, ['csrf' => own_new_token()]);
 }
 
 if (own_rate_limited('contact', 5, 3600)) {
