@@ -3,21 +3,21 @@
     <head>
         <meta charset="utf-8">
         <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <title>Servicios | OWN Consultoría</title>
-        <meta name="description" content="Servicios de OWN Consultoría: análisis de metales, procesos químicos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+        <title>Servicios ambientales y análisis químicos en Catamarca | OWN</title>
+        <meta name="description" content="Análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales en Catamarca y el NOA. Conocé cada servicio en detalle.">
     <link rel="canonical" href="https://www.ownconsultoria.com/services.php">
     <meta property="og:site_name" content="OWN Consultoría">
     <meta property="og:locale" content="es_AR">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Servicios | OWN Consultoría">
-    <meta property="og:description" content="Servicios de OWN Consultoría: análisis de metales, procesos químicos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <meta property="og:title" content="Servicios ambientales y análisis químicos en Catamarca | OWN">
+    <meta property="og:description" content="Análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales en Catamarca y el NOA. Conocé cada servicio en detalle.">
     <meta property="og:url" content="https://www.ownconsultoria.com/services.php">
     <meta property="og:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
     <meta property="og:image:width" content="534">
     <meta property="og:image:height" content="291">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Servicios | OWN Consultoría">
-    <meta name="twitter:description" content="Servicios de OWN Consultoría: análisis de metales, procesos químicos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <meta name="twitter:title" content="Servicios ambientales y análisis químicos en Catamarca | OWN">
+    <meta name="twitter:description" content="Análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales en Catamarca y el NOA. Conocé cada servicio en detalle.">
     <meta name="twitter:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -100,6 +100,7 @@
                                     <b style="color: #2b4b80 ">Diseñamos laboratorios químicos desde su diagramación hasta la puesta en marcha.
                                     Proveemos de mano de obra especializada para la operación de laboratorios químicos.</b>  
                                 </p>
+                                        <p><a href="analisis-quimicos.php" style="color:#e9802d;font-weight:600;">Ver más sobre este servicio &rarr;</a></p>
                             </div>
                         </div>
                     </div>
@@ -119,6 +120,7 @@
                                 comunicación en planta.<br>
                                 <b style="color: #2b4b80 ">Optimización y desarrollo</b> de técnicas analíticas para laboratorio de análisis químicos.
                                 </p>
+                                        <p><a href="procesos-quimicos.php" style="color:#e9802d;font-weight:600;">Ver más sobre este servicio &rarr;</a></p>
                             </div>
                         </div>
                     </div>
@@ -137,6 +139,7 @@
                                 Diseño de cursos adaptados a los requerimientos del cliente. Modalidad in situ y online.
                                 <br>
                                </p>
+                                        <p><a href="capacitacion-ambiental.php" style="color:#e9802d;font-weight:600;">Ver más sobre este servicio &rarr;</a></p>
                             </div>
                         </div>
                     </div>
@@ -159,6 +162,7 @@
                                 Trabajos de Topografía, Geodesia Moderna y AeroFotogramétrico: Planimetría topográfica, mensuras mineras, labor legal, petición de mensura y verificación de estados parcelarios.
                                 Logística Integral para campamentos mineros y de exploración.
                                 </p>
+                                        <p><a href="consultoria-ambiental.php" style="color:#e9802d;font-weight:600;">Ver más sobre este servicio &rarr;</a></p>
                             </div>
                         </div>
                     </div>
@@ -175,6 +179,7 @@
                                     Auditorías internas de gestión, técnicas y ambientales.
                                     Soporte para acreditación de análisis químicos y certificación de procesos.
                                 </p>
+                                        <p><a href="certificaciones-iso.php" style="color:#e9802d;font-weight:600;">Ver más sobre este servicio &rarr;</a></p>
                             </div>
                         </div>
                     </div>					
@@ -239,6 +244,7 @@
                                         <li></li>
                                     </ul>--> 
                                     </p>
+                                        <p><a href="soluciones-ambientales.php" style="color:#e9802d;font-weight:600;">Ver más sobre este servicio &rarr;</a></p>
                             </div>
                         </div>
                     </div>					

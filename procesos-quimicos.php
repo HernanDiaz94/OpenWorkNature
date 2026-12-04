@@ -1,0 +1,175 @@
+<!doctype html>
+<html class="no-js" lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>Procesos químicos y calibración de equipos | OWN Consultoría</title>
+        <meta name="description" content="Monitoreo de parámetros, calibración y verificación de equipos con patrones trazables, y optimización de técnicas analíticas en plantas y laboratorios.">
+    <link rel="canonical" href="https://www.ownconsultoria.com/procesos-quimicos.php">
+    <meta property="og:site_name" content="OWN Consultoría">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Procesos químicos y calibración de equipos | OWN Consultoría">
+    <meta property="og:description" content="Monitoreo de parámetros, calibración y verificación de equipos con patrones trazables, y optimización de técnicas analíticas en plantas y laboratorios.">
+    <meta property="og:url" content="https://www.ownconsultoria.com/procesos-quimicos.php">
+    <meta property="og:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
+    <meta property="og:image:width" content="534">
+    <meta property="og:image:height" content="291">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Procesos químicos y calibración de equipos | OWN Consultoría">
+    <meta name="twitter:description" content="Monitoreo de parámetros, calibración y verificación de equipos con patrones trazables, y optimización de técnicas analíticas en plantas y laboratorios.">
+    <meta name="twitter:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="manifest" href="site.webmanifest">
+		<link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+		<link rel="apple-touch-icon" href="assets/img/icons/icon-192.png">
+		<meta name="theme-color" content="#1f3f6e">
+
+		<!-- CSS here -->
+            <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+            <link rel="stylesheet" href="assets/css/flaticon.css">
+            <link rel="stylesheet" href="assets/css/slicknav.css">
+            <link rel="stylesheet" href="assets/css/animate.min.css">
+            <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+            <link rel="stylesheet" href="assets/css/themify-icons.css">
+            <link rel="stylesheet" href="assets/css/style.css">
+            <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
+            <link rel="stylesheet" href="assets/css/responsive.css">
+   </head>
+   <body>
+    
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/img/logo/Logo.png" alt="" width="534" height="291" decoding="async">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+<?php include "menu.php" ?>
+    </header>
+
+    <main>
+        <div class="haveAproject2 mb-5" id="servicio-hero">
+            <div class="container">
+                <div class="row d-flex justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="section-tittle text-center">
+                            <span class="section-kicker">Servicios</span>
+                            <h1>Procesos químicos y calibración</h1>
+                            <p>Acompañamos la operación diaria de laboratorios y plantas: monitoreo, calibración con patrones trazables y desarrollo de técnicas analíticas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="generating-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 col-md-12">
+                        <div class="single-generating d-flex mb-30">
+                            <div class="col-md-2 d-none d-lg-block rombo1 mt-3"></div>
+                            <div class="generating-cap">
+                                <h2>Monitoreo</h2>
+                                <ul style="list-style:disc;padding-left:22px;">
+                                    <li>Agua, efluentes, suelos y residuos.</li>
+                                    <li>Emisiones gaseosas y calidad de aire.</li>
+                                    <li>Seguimiento periódico de parámetros críticos de proceso.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12 col-md-12">
+                        <div class="single-generating d-flex mb-30">
+                            <div class="col-md-2 d-none d-lg-block rombo2 mt-3"></div>
+                            <div class="generating-cap">
+                                <h2>Calibración y verificación</h2>
+                                <ul style="list-style:disc;padding-left:22px;">
+                                    <li>Calibración y verificación de equipos y material volumétrico.</li>
+                                    <li>Patrones nacionales e internacionales trazables.</li>
+                                    <li>Calibración y certificación de caudalímetros.</li>
+                                    <li>Ingeniería y desarrollo de sistemas de comunicación en planta.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12 col-md-12">
+                        <div class="single-generating d-flex mb-30">
+                            <div class="col-md-2 d-none d-lg-block rombo3 mt-3"></div>
+                            <div class="generating-cap">
+                                <h2>Desarrollo analítico</h2>
+                                <ul style="list-style:disc;padding-left:22px;">
+                                    <li>Optimización de técnicas para laboratorios de análisis químicos.</li>
+                                    <li>Validación de métodos y control de calidad interno.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="generating-cap mb-30">
+                            <h2>Para quién es</h2>
+                            <p>A laboratorios que deben sostener la trazabilidad de sus mediciones, y a plantas de proceso que necesitan controlar variables críticas sin frenar la producción.</p>
+                            <h2 class="mt-4">Cómo trabajamos</h2>
+                            <ol style="padding-left:22px;">
+                                <li>Relevamos el equipamiento y los parámetros que se miden.</li>
+                                <li>Definimos qué calibrar y con qué patrones.</li>
+                                <li>Ejecutamos la calibración o el monitoreo en planta.</li>
+                                <li>Dejamos registros y criterios de aceptación para auditorías.</li>
+                            </ol>
+                            <h2 class="mt-4">Preguntas frecuentes</h2>
+                            <h3 class="h5 mt-3">¿Qué diferencia hay entre calibrar y verificar?</h3>
+                            <p>Calibrar ajusta el equipo contra un patrón de referencia; verificar comprueba que sigue dentro de tolerancia. Para auditorías y sistemas de gestión se requieren ambos.</p>
+                            <h3 class="h5 mt-3">¿Emiten certificados?</h3>
+                            <p>Se entregan registros de calibración con trazabilidad y criterios de aceptación definidos.</p>
+                            <h3 class="h5 mt-3">¿Pueden trabajar dentro de una planta en operación?</h3>
+                            <p>Sí, planificamos las tareas con paradas mínimas y protocolos de seguridad acordados con la planta.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <p><strong>Otros servicios:</strong>
+                            <a href="analisis-quimicos.php" style="color:#e9802d;font-weight:600;">Análisis químicos</a>
+                            <a href="certificaciones-iso.php" style="color:#e9802d;font-weight:600;">Certificaciones ISO</a>
+                        </p>
+                        <p>
+                            <a href="contact.php" style="color:#fff;background:#1f3f6e;padding:12px 26px;border-radius:6px;display:inline-block;font-weight:600;">Pedir una propuesta</a>
+                            <a href="services.php" style="color:#1f3f6e;font-weight:600;margin-left:18px;">Ver todos los servicios</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="have-project">
+      <?php include "proyect.php" ?>
+        </div>
+    </main>
+   <footer>
+    <?php include "footer.php"?>
+   </footer>
+  <!-- JS here -->
+        <script src="./assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="./assets/js/vendor/jquery-1.12.4.min.js"></script>
+        <script src="./assets/js/popper.min.js"></script>
+        <script src="./assets/js/bootstrap.min.js"></script>
+        <script src="./assets/js/jquery.slicknav.min.js"></script>
+        <script src="./assets/js/wow.min.js"></script>
+    <script src="./assets/js/animated.headline.js"></script>
+        <script src="./assets/js/jquery.scrollUp.min.js"></script>
+    <script src="./assets/js/jquery.sticky.js"></script>
+        <script src="./assets/js/plugins.js"></script>
+        <script src="./assets/js/main.js?v=<?= filemtime(__DIR__ . '/assets/js/main.js') ?>"></script>
+    </body>
+</html>

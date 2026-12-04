@@ -4,21 +4,21 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>OWN Consultoría | Servicios ambientales y químicos</title>
-    <meta name="description" content="OWN Consultoría brinda servicios de análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <title>Consultoría ambiental y análisis químicos en Catamarca | OWN</title>
+    <meta name="description" content="OWN Consultoría: análisis químicos, certificaciones ISO, capacitación y soluciones ambientales para industrias, mineras y organismos de Catamarca y el NOA.">
     <link rel="canonical" href="https://www.ownconsultoria.com/">
     <meta property="og:site_name" content="OWN Consultoría">
     <meta property="og:locale" content="es_AR">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="OWN Consultoría | Servicios ambientales y químicos">
-    <meta property="og:description" content="OWN Consultoría brinda servicios de análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <meta property="og:title" content="Consultoría ambiental y análisis químicos en Catamarca | OWN">
+    <meta property="og:description" content="OWN Consultoría: análisis químicos, certificaciones ISO, capacitación y soluciones ambientales para industrias, mineras y organismos de Catamarca y el NOA.">
     <meta property="og:url" content="https://www.ownconsultoria.com/">
     <meta property="og:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
     <meta property="og:image:width" content="534">
     <meta property="og:image:height" content="291">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="OWN Consultoría | Servicios ambientales y químicos">
-    <meta name="twitter:description" content="OWN Consultoría brinda servicios de análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <meta name="twitter:title" content="Consultoría ambiental y análisis químicos en Catamarca | OWN">
+    <meta name="twitter:description" content="OWN Consultoría: análisis químicos, certificaciones ISO, capacitación y soluciones ambientales para industrias, mineras y organismos de Catamarca y el NOA.">
     <meta name="twitter:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -137,7 +137,7 @@
                                 <p>Diagramación, puesta en marcha y operación de laboratorios químicos. Provisión de mano de obra especializada para la operación de laboratorios y plantas de tratamiento de aguas y efluentes. </p>
                             </div>
                             <div class="do-btn">
-                                <a href="services.php"><i class="ti-arrow-right"></i> Mas Info</a>
+                                <a href="analisis-quimicos.php"><i class="ti-arrow-right"></i> Mas Info</a>
                             </div>
                         </div>
                     </div>
@@ -151,7 +151,7 @@
                                     analíticas para laboratorio de análisis químicos. </p>
                             </div>
                             <div class="do-btn">
-                                <a href="services.php"><i class="ti-arrow-right"></i> Mas Info</a>
+                                <a href="procesos-quimicos.php"><i class="ti-arrow-right"></i> Mas Info</a>
                             </div>
                         </div>
                     </div>
@@ -163,7 +163,7 @@
                                 <p>Capacitación en técnicas y gestión de laboratorios y plantas de tratamiento de efluentes. Diseño de cursos adaptados a los requerimientos del cliente. Modalidad in situ - on line.</p>
                             </div>
                             <div class="do-btn">
-                                <a href="services.php"><i class="ti-arrow-right"></i> Mas Info</a>
+                                <a href="capacitacion-ambiental.php"><i class="ti-arrow-right"></i> Mas Info</a>
                             </div>
                         </div>
                     </div>
@@ -177,7 +177,7 @@
                                 <p>Asesoramiento en protocolos de toma y preparación de muestras y análisis químicos. Redacción y control de procedimientos. Soporte para acreditación de análisis químicos y certificación de procesos.</p>
                             </div>
                             <div class="do-btn">
-                                <a href="services.php"><i class="ti-arrow-right"></i> Mas Info</a>
+                                <a href="consultoria-ambiental.php"><i class="ti-arrow-right"></i> Mas Info</a>
                             </div>
                         </div>
                     </div>
@@ -189,7 +189,7 @@
                                 <p>Diseño e implementación de Sistemas de Gestión bajo normas IRAM-ISO 9001, IRAM-ISO 14001 e ISO/IEC 17025. Sistemas integrados de gestión de laboratorios y plantas de efluentes. Enfoque basado en procesos.</p>
                             </div>
                             <div class="do-btn">
-                                <a href="services.php"><i class="ti-arrow-right"></i> Mas Info</a>
+                                <a href="certificaciones-iso.php"><i class="ti-arrow-right"></i> Mas Info</a>
                             </div>
                         </div>
                     </div>
@@ -201,7 +201,7 @@
                                 <p>Diagramación, puesta en marcha y operación de plantas de agua y plantas de tratamiento de efluentes. Informes EIA-IIA. Actividades fundadas en el desarrollo sustentable.</p>
                             </div>
                             <div class="do-btn">
-                                <a href="services.php"><i class="ti-arrow-right"></i> Mas Info</a>
+                                <a href="soluciones-ambientales.php"><i class="ti-arrow-right"></i> Mas Info</a>
                             </div>
                         </div>
                     </div>

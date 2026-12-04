@@ -24,12 +24,12 @@
                                         <li><a href="about.php">Nosotros</a></li>
                                         <li><a href="services.php">Servicios</a>
 											<ul class="submenu">
-                                                <li><a href="services.php#analisis">Análisis de Metales</a></li>
-                                                <li><a href="services.php#procesos">Procesos Químicos</a></li>
-                                                <li><a href="services.php#capacitacion">Capacitación y Entrenamiento</a></li>
-                                                <li><a href="services.php#consultoria">Consultoría y Soporte</a></li>
-                                                <li><a href="services.php#certificaciones">Certificaciones ISO</a></li>
-                                                <li><a href="services.php#soluciones">Soluciones Ambientales</a></li>
+                                                <li><a href="analisis-quimicos.php">Análisis de Metales</a></li>
+                                                <li><a href="procesos-quimicos.php">Procesos Químicos</a></li>
+                                                <li><a href="capacitacion-ambiental.php">Capacitación y Entrenamiento</a></li>
+                                                <li><a href="consultoria-ambiental.php">Consultoría y Soporte</a></li>
+                                                <li><a href="certificaciones-iso.php">Certificaciones ISO</a></li>
+                                                <li><a href="soluciones-ambientales.php">Soluciones Ambientales</a></li>
                                               
                                             </ul>
 										</li>

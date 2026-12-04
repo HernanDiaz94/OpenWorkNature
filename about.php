@@ -4,21 +4,21 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Nosotros | OWN Consultoría</title>
-    <meta name="description" content="Conocé a OWN Consultoría: experiencia en servicios ambientales, análisis químicos y soluciones para la industria.">
+    <title>Quiénes somos | OWN Consultoría en Catamarca</title>
+    <meta name="description" content="Equipo técnico de OWN Consultoría en Catamarca: certificación ISO 9001, laboratorio y gestión ambiental al servicio de industrias, mineras y organismos del NOA.">
     <link rel="canonical" href="https://www.ownconsultoria.com/about.php">
     <meta property="og:site_name" content="OWN Consultoría">
     <meta property="og:locale" content="es_AR">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Nosotros | OWN Consultoría">
-    <meta property="og:description" content="Conocé a OWN Consultoría: experiencia en servicios ambientales, análisis químicos y soluciones para la industria.">
+    <meta property="og:title" content="Quiénes somos | OWN Consultoría en Catamarca">
+    <meta property="og:description" content="Equipo técnico de OWN Consultoría en Catamarca: certificación ISO 9001, laboratorio y gestión ambiental al servicio de industrias, mineras y organismos del NOA.">
     <meta property="og:url" content="https://www.ownconsultoria.com/about.php">
     <meta property="og:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
     <meta property="og:image:width" content="534">
     <meta property="og:image:height" content="291">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Nosotros | OWN Consultoría">
-    <meta name="twitter:description" content="Conocé a OWN Consultoría: experiencia en servicios ambientales, análisis químicos y soluciones para la industria.">
+    <meta name="twitter:title" content="Quiénes somos | OWN Consultoría en Catamarca">
+    <meta name="twitter:description" content="Equipo técnico de OWN Consultoría en Catamarca: certificación ISO 9001, laboratorio y gestión ambiental al servicio de industrias, mineras y organismos del NOA.">
     <meta name="twitter:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
