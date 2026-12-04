@@ -570,7 +570,7 @@ header, .header-area { position: relative !important; z-index: 1200 !important; 
 .text-primary { color: #0b5ed7 !important; }
 .text-primary:hover, .text-primary:focus { color: #0a53be !important; }
 /* Galería: tarjetas verticales 3:4, la misma proporción de las fotos, para no recortarlas */
-.about-gallery-slide img { width: 100%; height: auto; aspect-ratio: 3 / 4; max-height: 470px; object-fit: cover; }
+.about-gallery-slide img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
 
 /* En móvil las flechas van encima de la foto para no comerle ancho */
 @media (max-width: 767px) {
