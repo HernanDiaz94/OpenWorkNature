@@ -9,13 +9,18 @@ declare(strict_types=1);
  * Uso:  $r = own_smtp_send($cfg, $to, $asunto, $html, $replyTo);
  *       if (!$r['ok']) { error_log($r['error']); }
  */
-function own_smtp_send_once(array $cfg, $to, string $subject, string $htmlBody, string $replyTo = '', string $replyName = '', $textBody = null): array
+function own_smtp_send_once(array $cfg, $to, string $subject, string $htmlBody, string $replyTo = '', string $replyName = '', $textBody = null, $bcc = []): array
 {
     // Acepta un string con comas o un array de direcciones.
     if (is_string($to)) {
         $to = preg_split('/[\s,;]+/', $to, -1, PREG_SPLIT_NO_EMPTY) ?: [];
     }
     $to = array_values(array_unique(array_filter(array_map('trim', (array) $to), 'strlen')));
+    // Copias ocultas: van solo en el sobre (RCPT TO), nunca en los encabezados.
+    if (is_string($bcc)) {
+        $bcc = preg_split('/[\s,;]+/', $bcc, -1, PREG_SPLIT_NO_EMPTY) ?: [];
+    }
+    $bcc = array_values(array_unique(array_filter(array_map('trim', (array) $bcc), 'strlen')));
 
     $host = trim((string) ($cfg['host'] ?? ''));
     $port = (int) ($cfg['port'] ?? 587);
@@ -31,7 +36,7 @@ function own_smtp_send_once(array $cfg, $to, string $subject, string $htmlBody, 
     if ($to === []) {
         return ['ok' => false, 'error' => 'sin destinatarios configurados'];
     }
-    foreach ($to as $dest) {
+    foreach (array_merge($to, $bcc) as $dest) {
         if (!filter_var($dest, FILTER_VALIDATE_EMAIL)) {
             return ['ok' => false, 'error' => 'destinatario invalido: ' . $dest];
         }
@@ -40,7 +45,7 @@ function own_smtp_send_once(array $cfg, $to, string $subject, string $htmlBody, 
         return ['ok' => false, 'error' => 'direccion de correo invalida (from)'];
     }
     // Evita inyeccion de cabeceras por cualquier via.
-    if (preg_match('/[\r\n]/', implode(',', $to) . $from . $subject . $replyTo . $replyName)) {
+    if (preg_match('/[\r\n]/', implode(',', $to) . implode(',', $bcc) . $from . $subject . $replyTo . $replyName)) {
         return ['ok' => false, 'error' => 'caracter de salto de linea en cabeceras'];
     }
 
@@ -129,7 +134,7 @@ function own_smtp_send_once(array $cfg, $to, string $subject, string $htmlBody, 
     if ($code !== 250) {
         return $fail('MAIL FROM', $code, $text);
     }
-    foreach ($to as $dest) {
+    foreach (array_merge($to, $bcc) as $dest) {
         $cmd('RCPT TO:<' . $dest . '>');
         [$code, $text] = $reply();
         if ($code !== 250 && $code !== 251) {
@@ -193,7 +198,7 @@ function own_smtp_send_once(array $cfg, $to, string $subject, string $htmlBody, 
  * El servidor del hosting corta el handshake TLS de forma intermitente.
  * Se reintenta con espera creciente para no perder el mensaje del cliente.
  */
-function own_smtp_send(array $cfg, $to, string $subject, string $htmlBody, string $replyTo = '', string $replyName = '', $textBody = null): array
+function own_smtp_send(array $cfg, $to, string $subject, string $htmlBody, string $replyTo = '', string $replyName = '', $textBody = null, $bcc = []): array
 {
     $intentos = [0, 1500000, 4000000];
     $result = null;
@@ -201,7 +206,7 @@ function own_smtp_send(array $cfg, $to, string $subject, string $htmlBody, strin
         if ($i > 0) {
             usleep($espera);
         }
-        $result = own_smtp_send_once($cfg, $to, $subject, $htmlBody, $replyTo, $replyName, $textBody);
+        $result = own_smtp_send_once($cfg, $to, $subject, $htmlBody, $replyTo, $replyName, $textBody, $bcc);
         if ($result['ok']) {
             return $result;
         }
