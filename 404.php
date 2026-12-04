@@ -40,7 +40,7 @@
                 <div class="row d-flex justify-content-center">
                     <div class="col-lg-8 text-center">
                         <div class="section-tittle text-center">
-                            <h2>Error 404</h2>
+                            <h1>Error 404</h1>
                         </div>
                         <p class="sample-text">
                             La página que buscás no existe o cambió de dirección.

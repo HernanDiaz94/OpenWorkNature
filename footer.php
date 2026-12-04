@@ -15,3 +15,19 @@
             </div>
         </div>
         <!-- Footer End-->
+<!-- Respaldo del preloader: si main.js no llega a ocultarlo (un recurso colgado o jQuery sin cargar),
+     la pagina no puede quedar tapada para siempre. -->
+<script>
+(function () {
+    setTimeout(function () {
+        var pre = document.getElementById('preloader-active');
+        if (!pre) { return; }
+        var est = window.getComputedStyle(pre);
+        if (est.display === 'none' || est.visibility === 'hidden' || parseFloat(est.opacity) === 0) { return; }
+        pre.style.transition = 'opacity .3s ease';
+        pre.style.opacity = '0';
+        document.body.style.overflow = 'visible';
+        setTimeout(function () { if (pre.parentNode) { pre.parentNode.removeChild(pre); } }, 320);
+    }, 3500);
+})();
+</script>

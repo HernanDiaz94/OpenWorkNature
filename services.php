@@ -5,6 +5,20 @@
         <meta http-equiv="x-ua-compatible" content="ie=edge">
         <title>Servicios | OWN Consultoría</title>
         <meta name="description" content="Servicios de OWN Consultoría: análisis de metales, procesos químicos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <link rel="canonical" href="https://www.ownconsultoria.com/services.php">
+    <meta property="og:site_name" content="OWN Consultoría">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Servicios | OWN Consultoría">
+    <meta property="og:description" content="Servicios de OWN Consultoría: análisis de metales, procesos químicos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <meta property="og:url" content="https://www.ownconsultoria.com/services.php">
+    <meta property="og:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
+    <meta property="og:image:width" content="534">
+    <meta property="og:image:height" content="291">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Servicios | OWN Consultoría">
+    <meta name="twitter:description" content="Servicios de OWN Consultoría: análisis de metales, procesos químicos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <meta name="twitter:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <link rel="manifest" href="site.webmanifest">

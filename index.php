@@ -6,6 +6,20 @@
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>OWN Consultoría | Servicios ambientales y químicos</title>
     <meta name="description" content="OWN Consultoría brinda servicios de análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <link rel="canonical" href="https://www.ownconsultoria.com/">
+    <meta property="og:site_name" content="OWN Consultoría">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="OWN Consultoría | Servicios ambientales y químicos">
+    <meta property="og:description" content="OWN Consultoría brinda servicios de análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <meta property="og:url" content="https://www.ownconsultoria.com/">
+    <meta property="og:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
+    <meta property="og:image:width" content="534">
+    <meta property="og:image:height" content="291">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OWN Consultoría | Servicios ambientales y químicos">
+    <meta name="twitter:description" content="OWN Consultoría brinda servicios de análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales.">
+    <meta name="twitter:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="manifest" href="site.webmanifest">
@@ -26,6 +40,34 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/own.css?v=<?= filemtime(__DIR__ . '/assets/css/own.css') ?>">
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "OWN Consultoría",
+      "alternateName": "Open Work Nature",
+      "url": "https://www.ownconsultoria.com/",
+      "logo": "https://www.ownconsultoria.com/assets/img/logo/Logo.png",
+      "image": "https://www.ownconsultoria.com/assets/img/hero/slider21.webp",
+      "description": "Consultoría ambiental y química en Catamarca, Argentina: análisis de metales, procesos químicos, capacitación, certificaciones ISO y soluciones ambientales.",
+      "email": "info@openwork-nature.com",
+      "telephone": "+5493834543727",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Fernando del Valle de Catamarca",
+        "postalCode": "4700",
+        "addressRegion": "Catamarca",
+        "addressCountry": "AR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Argentina"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/open-work-nature/"
+      ]
+    }
+    </script>
 </head>
 
 <body>

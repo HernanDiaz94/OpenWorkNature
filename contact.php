@@ -31,6 +31,20 @@ if (isset($_GET['c'], $_GET['m'])) {
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>Contacto | OWN Consultoría</title>
     <meta name="description" content="Contactá a OWN Consultoría para solicitar presupuesto o realizar consultas sobre servicios ambientales, análisis químicos y certificaciones.">
+    <link rel="canonical" href="https://www.ownconsultoria.com/contact.php">
+    <meta property="og:site_name" content="OWN Consultoría">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contacto | OWN Consultoría">
+    <meta property="og:description" content="Contactá a OWN Consultoría para solicitar presupuesto o realizar consultas sobre servicios ambientales, análisis químicos y certificaciones.">
+    <meta property="og:url" content="https://www.ownconsultoria.com/contact.php">
+    <meta property="og:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
+    <meta property="og:image:width" content="534">
+    <meta property="og:image:height" content="291">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contacto | OWN Consultoría">
+    <meta name="twitter:description" content="Contactá a OWN Consultoría para solicitar presupuesto o realizar consultas sobre servicios ambientales, análisis químicos y certificaciones.">
+    <meta name="twitter:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="manifest" href="site.webmanifest">
