@@ -40,7 +40,7 @@ function own_respond(bool $isAjax, bool $ok, string $message, string $type = 'da
         exit;
     }
     $safeType = in_array($type, ['success', 'danger', 'warning', 'info'], true) ? $type : 'danger';
-    header('Location: contact.php?m=' . rawurlencode(base64_encode($message)) . '&c=' . rawurlencode(base64_encode($safeType)));
+    header('Location: contacto.php?m=' . rawurlencode(base64_encode($message)) . '&c=' . rawurlencode(base64_encode($safeType)));
     exit;
 }
 

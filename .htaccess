@@ -72,3 +72,12 @@ AddType font/woff2 .woff2
  RewriteCond %{REQUEST_URI} !^/\.well-known/
  RewriteRule ^ https://www.ownconsultoria.com%{REQUEST_URI} [L,R=301]
 </IfModule>
+
+# --- URLs antiguas renombradas (about -> nosotros, services -> servicios, contact -> contacto) ---
+# Se mantienen redirigidas para no perder lo ya indexado ni los enlaces externos.
+<IfModule mod_rewrite.c>
+ RewriteEngine On
+ RewriteRule ^about\.php$ /nosotros.php [R=301,L]
+ RewriteRule ^services\.php$ /servicios.php [R=301,L]
+ RewriteRule ^contact\.php$ /contacto.php [R=301,L]
+</IfModule>

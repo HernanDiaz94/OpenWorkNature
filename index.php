@@ -107,7 +107,7 @@
                                         Acompañamos a la industria con análisis químicos, gestión ambiental y soporte especializado.
                                     </p>
                                     <div class="hero__btn" data-animation="fadeInLeft" data-delay=".8s">
-                                        <a href="contact.php" class="btn hero-btn">Solicitar presupuesto</a>
+                                        <a href="contacto.php" class="btn hero-btn">Solicitar presupuesto</a>
                                     </div>
                                 </div>
                             </div>
@@ -223,7 +223,7 @@
                             <span class="section-kicker">Nuestro enfoque</span>
                             <h3>Tenemos un plan para tu operación</h3>
                             <p>Generamos propuestas y soluciones competentes para nuestros clientes, dentro del marco del cuidado del medio ambiente y del trabajo colaborativo.</p>
-                            <a href="contact.php" class="btn">Contactate</a>
+                            <a href="contacto.php" class="btn">Contactate</a>
                         </div>
                     </div>
                 </div>

@@ -162,8 +162,8 @@
                             <a href="capacitacion-ambiental.php" style="color:#e9802d;font-weight:600;">Capacitación</a>
                         </p>
                         <p>
-                            <a href="contact.php" style="color:#fff;background:#1f3f6e;padding:12px 26px;border-radius:6px;display:inline-block;font-weight:600;">Pedir una propuesta</a>
-                            <a href="services.php" style="color:#1f3f6e;font-weight:600;margin-left:18px;">Ver todos los servicios</a>
+                            <a href="contacto.php" style="color:#fff;background:#1f3f6e;padding:12px 26px;border-radius:6px;display:inline-block;font-weight:600;">Pedir una propuesta</a>
+                            <a href="servicios.php" style="color:#1f3f6e;font-weight:600;margin-left:18px;">Ver todos los servicios</a>
                         </p>
                     </div>
                 </div>

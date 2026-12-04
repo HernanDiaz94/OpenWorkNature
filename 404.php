@@ -47,7 +47,7 @@
                         </p>
                         <div class="hero__btn">
                             <a href="index.php" class="btn hero-btn">Volver al inicio</a>
-                            <a href="contact.php" class="btn hero-btn">Contactarnos</a>
+                            <a href="contacto.php" class="btn hero-btn">Contactarnos</a>
                         </div>
                     </div>
                 </div>

@@ -6,13 +6,13 @@
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>Quiénes somos | OWN Consultoría en Catamarca</title>
     <meta name="description" content="Equipo técnico de OWN Consultoría en Catamarca: certificación ISO 9001, laboratorio y gestión ambiental al servicio de industrias, mineras y organismos del NOA.">
-    <link rel="canonical" href="https://www.ownconsultoria.com/about.php">
+    <link rel="canonical" href="https://www.ownconsultoria.com/nosotros.php">
     <meta property="og:site_name" content="OWN Consultoría">
     <meta property="og:locale" content="es_AR">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Quiénes somos | OWN Consultoría en Catamarca">
     <meta property="og:description" content="Equipo técnico de OWN Consultoría en Catamarca: certificación ISO 9001, laboratorio y gestión ambiental al servicio de industrias, mineras y organismos del NOA.">
-    <meta property="og:url" content="https://www.ownconsultoria.com/about.php">
+    <meta property="og:url" content="https://www.ownconsultoria.com/nosotros.php">
     <meta property="og:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
     <meta property="og:image:width" content="534">
     <meta property="og:image:height" content="291">
@@ -74,7 +74,7 @@
                                     <p class="hero-kicker" data-animation="fadeInLeft" data-delay=".4s">Quiénes somos</p>
                                     <h1 class="hero-about-title" data-animation="fadeInLeft" data-delay=".6s">Nos adaptamos a las necesidades de nuestros clientes en cada etapa del proceso.</h1>
                                     <div class="hero__btn" data-animation="fadeInLeft" data-delay=".8s">
-                                        <a href="contact.php" class="btn hero-btn">Contactate</a>
+                                        <a href="contacto.php" class="btn hero-btn">Contactate</a>
                                     </div>
                                 </div>
                             </div>

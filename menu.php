@@ -21,8 +21,8 @@
                                 <nav> 
                                     <ul id="navigation">    
                                         <li><a href="index.php"> Inicio</a></li>
-                                        <li><a href="about.php">Nosotros</a></li>
-                                        <li><a href="services.php">Servicios</a>
+                                        <li><a href="nosotros.php">Nosotros</a></li>
+                                        <li><a href="servicios.php">Servicios</a>
 											<ul class="submenu">
                                                 <li><a href="analisis-quimicos.php">Análisis de Metales</a></li>
                                                 <li><a href="procesos-quimicos.php">Procesos Químicos</a></li>
@@ -34,7 +34,7 @@
                                             </ul>
 										</li>
                                         <!--<li><a href="#">Clientes</a></li>-->
-                                        <li><a href="contact.php">Solicitar Presupuesto</a></li>
+                                        <li><a href="contacto.php">Solicitar Presupuesto</a></li>
                                         <li>
                                             <a href="https://www.linkedin.com/company/open-work-nature/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
                                                  <!-- <span ><i class="ti-linkedin"></i></span> icono viejo -->
@@ -52,7 +52,7 @@
                         </div>             
                        <div class="col-xl-2 col-lg-2 col-md-3">
                             <div class="header-right-btn f-right d-none d-lg-block">
-                                <a href="contact.php" class="btn header-btn">Contactate</a>
+                                <a href="contacto.php" class="btn header-btn">Contactate</a>
                             </div>
                         </div>
                         <!-- Mobile Menu -->

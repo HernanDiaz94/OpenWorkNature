@@ -10,7 +10,7 @@
                         </div>
                         <div class="col-lg-4">
                             <div class="wantToWork-btn proyect-btn-wrap text-lg-right">
-                                <a href="contact.php" class="btn hero-btn">Contactate</a>
+                                <a href="contacto.php" class="btn hero-btn">Contactate</a>
                             </div>
                         </div>
                     </div>

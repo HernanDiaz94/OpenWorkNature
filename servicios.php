@@ -5,13 +5,13 @@
         <meta http-equiv="x-ua-compatible" content="ie=edge">
         <title>Servicios ambientales y análisis químicos en Catamarca | OWN</title>
         <meta name="description" content="Análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales en Catamarca y el NOA. Conocé cada servicio en detalle.">
-    <link rel="canonical" href="https://www.ownconsultoria.com/services.php">
+    <link rel="canonical" href="https://www.ownconsultoria.com/servicios.php">
     <meta property="og:site_name" content="OWN Consultoría">
     <meta property="og:locale" content="es_AR">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Servicios ambientales y análisis químicos en Catamarca | OWN">
     <meta property="og:description" content="Análisis químicos, procesos, capacitación, consultoría, certificaciones ISO y soluciones ambientales en Catamarca y el NOA. Conocé cada servicio en detalle.">
-    <meta property="og:url" content="https://www.ownconsultoria.com/services.php">
+    <meta property="og:url" content="https://www.ownconsultoria.com/servicios.php">
     <meta property="og:image" content="https://www.ownconsultoria.com/assets/img/logo/Logo.png">
     <meta property="og:image:width" content="534">
     <meta property="og:image:height" content="291">
