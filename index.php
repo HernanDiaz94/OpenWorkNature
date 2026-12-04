@@ -248,214 +248,214 @@
 
                             <div class="carousel-item active">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z1.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z1.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z2.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z2.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z3.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z3.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z4.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z4.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z5.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z5.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z6.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z6.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z7.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z7.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z8.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z8.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z9.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z9.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z10.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z10.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z11.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z11.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z12.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z12.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z13.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z13.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z14.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z14.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z15.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z15.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z16.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z16.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z17.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z17.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z18.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="220">
+                                    <img class="img-fluid" src="logosClientes/z18.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="220">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z19.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z19.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z20.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z20.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z21.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
-                                </div>
-                            </div>
-
-                            <div class="carousel-item">
-                                <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z22.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z21.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
 
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z23.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z22.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
 
-
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z24.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z23.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
 
 
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z25.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z24.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                </div>
+                            </div>
+
+
+                            <div class="carousel-item">
+                                <div class="col-lg-2 col-md-6">
+                                    <img class="img-fluid" src="logosClientes/z25.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
 
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z26.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z26.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z27.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z27.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z28.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z28.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z29.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z29.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z30.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z30.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z31.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z31.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z32.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z32.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z33.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z33.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z34.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z34.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z35.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z35.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z36.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z36.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
 
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z37.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z37.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z38.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z38.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z39.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z39.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="col-lg-2 col-md-6">
-                                    <img class="img-fluid" src="logos21/z40.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
+                                    <img class="img-fluid" src="logosClientes/z40.webp" alt="Cliente de OWN Consultoría" loading="lazy" decoding="async" width="250" height="250">
                                 </div>
                             </div>
 
-                            <!-- Nuevo logo: copiar un bloque carousel-item y apuntar a logos21/archivo.webp -->
+                            <!-- Nuevo logo: copiar un bloque carousel-item y apuntar a logosClientes/archivo.webp -->
 
 
                         </div>
